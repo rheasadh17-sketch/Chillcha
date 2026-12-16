@@ -271,4 +271,32 @@ export const ARTICLE_GEN_Z: BlogPost = {
       ],
     },
   ],
+  faqHeading: 'Frequently Asked Questions About Gen Z Beverage Trends',
+  faqs: [
+    {
+      question: 'Why are Gen Z consumers in India moving away from traditional carbonated sodas?',
+      answer:
+        'Many Gen Z drinkers in India want more flavour variety than a single-note fizzy cola offers. They often look for lighter, layered drinks such as fruity iced teas, spiced iced milk chai, and citrus coolers that feel refreshing during warm afternoons. Trying new flavours also fits a wider preference for everyday variety, similar to switching playlists or exploring new neighbourhood cafés.',
+    },
+    {
+      question: 'What are some trending iced tea flavours in India among young adults?',
+      answer:
+        'Popular trending iced tea flavours in India span both crisp fruit blends and comforting chai-inspired pours. Peach, mango, lemon-mint, and mixed berry iced teas are widely enjoyed for their bright, easy-drinking taste. At the same time, chilled iced milk chai and chocolate-inspired chai appeal to young adults who prefer creamy, lightly spiced drinks during late-morning breaks or evening hangouts.',
+    },
+    {
+      question: 'How does social media influence modern beverage culture and drink choices?',
+      answer:
+        'Social media makes discovering new beverages fast and visual. Short videos and café photos featuring colourful layered pours, swirling milk ribbons, and fresh fruit garnishes frequently spark curiosity across friend groups. When someone spots an eye-catching drink online, they often share it in a group chat and try it together, turning a casual café stop into a shared tasting moment.',
+    },
+    {
+      question: 'What is the "little treat" trend in youth beverage habits?',
+      answer:
+        'The "little treat" habit refers to enjoying a small, affordable reward—such as a favourite flavoured iced tea or iced chai—during an ordinary weekday. For college students and young professionals, picking up a fun drink between lectures, commutes, or long work sessions breaks up routine without needing a special occasion or a large budget.',
+    },
+    {
+      question: 'What do young drinkers look for in a modern beverage brand?',
+      answer:
+        'Beyond balanced taste, young drinkers tend to connect with brands that feel authentic, playful, and easy to relate to. Clear flavour notes, eye-catching colours tied to real ingredients like fruit, mint, or tea spices, and a distinct brand personality help a drink stand out. Many also enjoy brands that offer interactive discovery and feel at home in everyday hangout culture.',
+    },
+  ],
 };

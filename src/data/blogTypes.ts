@@ -27,6 +27,11 @@ export type ArticleBlock =
       ctaTo?: string;
     };
 
+export interface BlogFaqItem {
+  question: string;
+  answer: string;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -47,6 +52,8 @@ export interface BlogPost {
   featuredDrinkIds: DrinkId[];
   keywords: string[];
   blocks: ArticleBlock[];
+  faqHeading: string;
+  faqs: BlogFaqItem[];
 }
 
 export const BLOG_MEDIA = {

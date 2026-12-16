@@ -269,4 +269,32 @@ export const ARTICLE_CHAI: BlogPost = {
       ],
     },
   ],
+  faqHeading: 'Frequently Asked Questions About Indian Chai & Beverage Culture',
+  faqs: [
+    {
+      question: 'Why is a terracotta kulhad traditionally used to serve chai in India?',
+      answer:
+        'A kulhad is a traditional, unglazed clay cup used for serving hot masala chai across roadside stalls and railway stations in India. Its porous earthenware absorbs a tiny amount of moisture, lending a subtle, earthy aroma to steaming spiced tea. For many people, holding a warm clay cup also carries a strong sense of nostalgia, comfort, and everyday hospitality.',
+    },
+    {
+      question: 'What is the difference between traditional masala chai and iced milk chai?',
+      answer:
+        'Traditional masala chai is simmered hot with black tea leaves, milk, sweetener, and warming spices like green cardamom, ginger, cinnamon, or cloves, then served steaming. Iced milk chai uses similar malty black tea and aromatic spice notes, brewed and cooled before being poured over ice with chilled milk. The flavour roots stay familiar, while the temperature and texture become crisp and refreshing.',
+    },
+    {
+      question: 'Why has iced chai grown popular in Indian café culture?',
+      answer:
+        'India’s warm climate across much of the year makes a steaming mug less appealing on humid afternoons, even for devoted tea lovers. Meanwhile, growing café culture introduced young people to tall, chilled milk coffees and iced drinks. Iced chai bridges both worlds—offering the nostalgic spice and Assam tea character people already love in a cold, café-style glass suited to sunny weather.',
+    },
+    {
+      question: 'Are modern iced teas and chillers replacing traditional hot chai in India?',
+      answer:
+        'No, modern chillers are growing alongside traditional hot chai rather than replacing it. Many Indian tea drinkers happily enjoy both depending on the weather, time of day, and setting. A steaming cup of ginger or cardamom chai still anchors rainy mornings and family gatherings, while iced milk chai and fruit-infused tea coolers fit naturally into warm commutes and afternoon hangouts.',
+    },
+    {
+      question: "How does India's traditional drink culture inspire modern tea coolers today?",
+      answer:
+        'India has a long tradition of seasonal, flavourful cold drinks such as nimbu pani, fresh fruit sharbats, and spiced home-brewed teas. Modern tea coolers draw directly from that heritage—pairing brewed tea with zesty lemon and mint, ripe mango, tangy berries, or familiar spices like cardamom and cinnamon. The result feels playful and contemporary while remaining recognisable to Indian palates.',
+    },
+  ],
 };

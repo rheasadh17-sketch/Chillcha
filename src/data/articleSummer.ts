@@ -288,4 +288,32 @@ export const ARTICLE_SUMMER: BlogPost = {
       ],
     },
   ],
+  faqHeading: 'Frequently Asked Questions About Refreshing Summer Drinks',
+  faqs: [
+    {
+      question: 'Can iced tea replace plain water for staying hydrated in summer?',
+      answer:
+        'No, iced tea should complement plain water rather than replace it completely. Plain cool water remains the simplest, most reliable choice for everyday hydration, especially in hot weather. Unsweetened or lightly sweetened iced teas do contain water and add pleasant flavour variety, but regular tea also contains caffeine and often added sugar, so alternating with plain water is a sensible habit.',
+    },
+    {
+      question: 'When is the best time of day to enjoy different summer cooler flavours?',
+      answer:
+        'Lighter, zesty flavours generally feel best when temperatures peak, while richer drinks suit cooler hours. Many people enjoy smooth, gently sweet peach iced tea in late morning, then switch to crisp lemon-mint during hot afternoon slumps. By golden hour, tropical mango or tangy berry coolers feel lively, and creamy iced milk chai or chocolate chai make a cosy evening pause.',
+    },
+    {
+      question: 'Why does homemade iced tea sometimes taste bitter or watered down?',
+      answer:
+        'Bitterness usually comes from steeping black tea leaves too long in boiling water, which pulls out harsher tannins that become more noticeable once cold. Watered-down tea happens when hot tea is poured directly over a few small ice cubes, causing rapid melting. Letting freshly brewed tea cool first and serving it over plenty of large, solid cubes keeps the flavour crisp.',
+    },
+    {
+      question: 'Does regular flavoured iced tea contain caffeine?',
+      answer:
+        'Yes, flavoured iced teas brewed from real black or green tea leaves naturally contain caffeine, though the exact amount depends on the tea blend, brewing strength, and serving size. If you are sensitive to caffeine or planning to sleep soon, it helps to enjoy caffeinated iced teas earlier in the day and switch to plain water later in the evening.',
+    },
+    {
+      question: 'How can I build an easy habit of drinking more fluids on hot days?',
+      answer:
+        'The easiest approach is to make cool water effortless to reach before you feel very thirsty. Keep a reusable bottle beside your desk or inside your bag, and take a few sips at regular cues—after waking up, between classes or meetings, and with meals. Pairing plain water with an occasional summer cooler or water-rich fruit also keeps routines enjoyable.',
+    },
+  ],
 };

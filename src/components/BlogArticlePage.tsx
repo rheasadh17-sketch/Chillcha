@@ -181,24 +181,26 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
   const post = getBlogPostBySlug(slug);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  const headings = useMemo(
-    () =>
-      post
-        ? post.blocks.filter(
-            (b): b is Extract<ArticleBlock, { type: 'heading' }> => b.type === 'heading'
-          )
-        : [],
-    [post]
-  );
+  const headings = useMemo(() => {
+    if (!post) return [];
+    const blockHeadings = post.blocks
+      .filter((b): b is Extract<ArticleBlock, { type: 'heading' }> => b.type === 'heading')
+      .map((b) => ({ id: b.id, text: b.text }));
+    if (post.faqs.length > 0) {
+      blockHeadings.push({ id: 'faq', text: 'Frequently Asked Questions' });
+    }
+    return blockHeadings;
+  }, [post]);
 
   const wordCount = useMemo(() => (post ? countPostWords(post) : 0), [post]);
 
   const jsonLd = useMemo(() => {
     if (!post) return undefined;
     const origin = window.location.origin;
-    return {
-      '@context': 'https://schema.org',
+    const articleUrl = `${origin}/blog/${post.slug}`;
+    const blogPosting = {
       '@type': 'BlogPosting',
+      '@id': `${articleUrl}#article`,
       headline: post.title,
       description: post.metaDescription,
       image: `${origin}${post.coverImage}`,
@@ -217,8 +219,31 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
       },
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': `${origin}/blog/${post.slug}`,
+        '@id': articleUrl,
       },
+    };
+
+    if (post.faqs.length === 0) {
+      return { '@context': 'https://schema.org', ...blogPosting };
+    }
+
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        blogPosting,
+        {
+          '@type': 'FAQPage',
+          '@id': `${articleUrl}#faq`,
+          mainEntity: post.faqs.map((item) => ({
+            '@type': 'Question',
+            name: item.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: item.answer,
+            },
+          })),
+        },
+      ],
     };
   }, [post, wordCount]);
 
@@ -385,6 +410,35 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
                 <ArticleContentBlock key={index} block={block} onSelectDrink={onSelectDrink} />
               ))}
             </div>
+
+            {/* Dedicated visible FAQ section for readers and answer engines */}
+            {post.faqs.length > 0 && (
+              <section
+                id="faq"
+                aria-labelledby="faq-heading"
+                className="mt-14 scroll-mt-24 border-t border-charcoal/15 pt-12"
+              >
+                <p className="text-xs font-semibold text-tea">Quick Answers</p>
+                <h2
+                  id="faq-heading"
+                  className="mt-2.5 text-2xl font-bold leading-snug tracking-tight text-charcoal sm:text-[1.75rem] text-balance"
+                >
+                  {post.faqHeading}
+                </h2>
+                <div className="mt-7 divide-y divide-charcoal/12 border-y border-charcoal/12">
+                  {post.faqs.map((item) => (
+                    <div key={item.question} className="py-6 first:pt-5 last:pb-5">
+                      <h3 className="text-lg font-bold leading-snug tracking-tight text-charcoal sm:text-[1.15rem]">
+                        {item.question}
+                      </h3>
+                      <p className="mt-2.5 text-[0.98rem] leading-[1.78] text-charcoal-soft sm:text-[1.02rem]">
+                        {item.answer}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* Quiet unboxed topics list */}
             <div className="mt-12 border-t border-charcoal/12 pt-6">

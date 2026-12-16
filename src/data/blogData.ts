@@ -3,7 +3,7 @@ import { ARTICLE_GEN_Z } from './articleGenZ';
 import { ARTICLE_SUMMER } from './articleSummer';
 import type { BlogCategory, BlogPost, TextRun } from './blogTypes';
 
-export type { ArticleBlock, BlogCategory, BlogPost, TextRun } from './blogTypes';
+export type { ArticleBlock, BlogCategory, BlogFaqItem, BlogPost, TextRun } from './blogTypes';
 
 export const BLOG_POSTS: BlogPost[] = [ARTICLE_GEN_Z, ARTICLE_SUMMER, ARTICLE_CHAI];
 
