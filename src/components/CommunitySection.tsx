@@ -175,21 +175,21 @@ export function CommunitySection({ onSelectDrink }: CommunitySectionProps) {
               <div className="flex items-center gap-2">
                 <AppLink
                   to="/contact"
-                  aria-label="Instagram placeholder link"
+                  aria-label="Instagram handle on CHILLCHA Contact page"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <Instagram className="h-4 w-4" />
                 </AppLink>
                 <AppLink
                   to="/contact"
-                  aria-label="Threads placeholder link"
+                  aria-label="Threads updates via CHILLCHA Contact page"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <AtSign className="h-4 w-4" />
                 </AppLink>
                 <AppLink
                   to="/contact"
-                  aria-label="YouTube placeholder link"
+                  aria-label="YouTube updates via CHILLCHA Contact page"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <Youtube className="h-4 w-4" />

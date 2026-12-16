@@ -170,7 +170,7 @@ export function BlogIndexPage() {
                     to={`/blog/${leadPost.slug}`}
                     className={`inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-semibold whitespace-nowrap transition-all duration-200 active:scale-[0.98] ${leadPost.buttonClass}`}
                   >
-                    Read More
+                    Read More<span className="sr-only">: {leadPost.title}</span>
                     <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                   </AppLink>
                 </div>
@@ -226,7 +226,7 @@ export function BlogIndexPage() {
                       to={`/blog/${post.slug}`}
                       className={`inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold whitespace-nowrap transition-all duration-200 active:scale-[0.98] ${post.buttonClass}`}
                     >
-                      Read More
+                      Read More<span className="sr-only">: {post.title}</span>
                       <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                     </AppLink>
                   </div>
@@ -246,8 +246,14 @@ export function BlogIndexPage() {
               EXPLORE THE SIX CHILLCHA BLENDS.
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-cream/85">
-              Compare tasting notes across our chai and fruity iced tea collection, or take the
-              four-question quiz to match your mood.
+              Compare tasting notes across our chai and fruity iced tea collection, learn{' '}
+              <AppLink
+                to="/about"
+                className="font-semibold text-cream underline decoration-cream/45 underline-offset-[3px] transition-colors duration-150 hover:text-peach hover:decoration-peach"
+              >
+                about CHILLCHA
+              </AppLink>
+              , or take the four-question quiz to match your mood.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3">

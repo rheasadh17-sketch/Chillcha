@@ -29,13 +29,13 @@ export function HeroSection({ onSelectDrink }: HeroSectionProps) {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:gap-4">
-              <a
-                href="#drinks"
+              <AppLink
+                to="/#drinks"
                 className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-tea px-7 py-3 text-sm font-semibold text-cream whitespace-nowrap shrink-0 transition-all duration-200 hover:bg-tea-dark active:scale-[0.98]"
               >
                 Explore Our Drinks
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-              </a>
+              </AppLink>
 
               <AppLink
                 to="/about"
@@ -63,7 +63,7 @@ export function HeroSection({ onSelectDrink }: HeroSectionProps) {
             <div className="relative h-full min-h-[320px] overflow-hidden rounded-[2rem] bg-cream-deep shadow-[0_24px_60px_-22px_rgba(112,69,47,0.32)] sm:min-h-[420px] lg:min-h-[500px]">
               <ResilientImage
                 src={MEDIA.heroLineup}
-                alt="Four tall clear glasses of CHILLCHA iced milk chai, peach iced tea, mixed berry iced tea, and lemon mint iced tea arranged on a sunlit cream stone table with fresh fruit and mint"
+                alt="Four ribbed glasses of CHILLCHA iced chai, peach, berry, and lemon-mint flavoured iced tea on a sunlit travertine slab"
                 loading="eager"
                 fallbackLabel="CHILLCHA Signature Lineup"
                 className="h-full w-full object-cover"

@@ -51,7 +51,7 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
               <div className="relative h-full min-h-[300px] overflow-hidden rounded-[2rem] bg-cream-deep sm:min-h-[380px] lg:min-h-[440px]">
                 <ResilientImage
                   src={MEDIA.cafeFriends}
-                  alt="Three cheerful young friends laughing and clinking chilled glasses of iced chai, peach iced tea, and berry iced tea at a sunlit modern café table"
+                  alt="Three young Indian friends laughing and toasting iced chai, peach, and berry iced tea at a sunlit wooden café table"
                   loading={asPage ? 'eager' : 'lazy'}
                   fallbackLabel="Friends at the Café"
                   className="h-full w-full object-cover object-center"
@@ -78,15 +78,31 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
 
               <div className="mt-6 space-y-4 max-w-[60ch] text-[0.975rem] leading-[1.7] text-charcoal-soft">
                 <p>
-                  For generations, Indian chai culture has been more than what&apos;s inside the
-                  cup—it&apos;s the pause between lectures, the excuse to gather with friends, and
-                  the rhythm of everyday life.
+                  For generations,{' '}
+                  <AppLink
+                    to="/blog/evolution-of-indian-beverages"
+                    className="font-semibold text-tea underline decoration-tea/40 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                  >
+                    Indian chai culture
+                  </AppLink>{' '}
+                  has been more than what&apos;s inside the cup—it&apos;s the pause between
+                  lectures, the excuse to gather with friends, and the rhythm of everyday life.
                 </p>
                 <p>
                   CHILLCHA celebrates that enduring love for chai and reimagines it for how young
                   people sip today. We bring together comforting iced chai in India and bright,
-                  fruit-forward flavoured iced teas in one bold, colourful collection of refreshing
-                  beverages.
+                  fruit-forward{' '}
+                  {asPage ? (
+                    <AppLink
+                      to="/#drinks"
+                      className="font-semibold text-tea underline decoration-tea/40 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                    >
+                      flavoured iced teas
+                    </AppLink>
+                  ) : (
+                    'flavoured iced teas'
+                  )}{' '}
+                  in one bold, colourful collection of refreshing beverages.
                 </p>
                 <p>
                   Whether you reach for slow-brewed cardamom chai over ice or a crisp splash of
@@ -110,6 +126,12 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
                   >
                     Read The Chill Journal
                   </AppLink>
+                  <AppLink
+                    to="/contact"
+                    className="inline-flex min-h-[44px] items-center text-sm font-semibold text-tea underline decoration-tea/40 underline-offset-4 whitespace-nowrap transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                  >
+                    Contact CHILLCHA
+                  </AppLink>
                 </div>
               ) : (
                 <div className="mt-6">
@@ -117,7 +139,7 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
                     to="/about"
                     className="group inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-tea whitespace-nowrap transition-colors duration-150 hover:text-tea-dark"
                   >
-                    Read our full story
+                    Read the CHILLCHA brand story
                     <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                   </AppLink>
                 </div>

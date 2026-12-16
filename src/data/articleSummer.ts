@@ -19,7 +19,7 @@ export const ARTICLE_SUMMER: BlogPost = {
   authorLocation: 'Bengaluru',
   coverImage: BLOG_MEDIA.summerHydration,
   coverAlt:
-    'Sunlit outdoor summer terrace table draped in cream linen with a ribbed glass carafe and tall frosted glasses of lemon mint, mango, and peach iced tea beside fresh fruit slices',
+    'Lemon-mint, mango, and peach iced teas beside a ribbed glass carafe and bowl of cut fruit on a sunlit garden table',
   coverCaption:
     'Chilled citrus, juicy orchard fruit, and plenty of crisp ice turn everyday warm-weather breaks into effortless moments of refreshment.',
   accentBarClass: 'bg-matcha',
@@ -129,7 +129,7 @@ export const ARTICLE_SUMMER: BlogPost = {
     {
       type: 'image',
       src: MEDIA.summerRooftop,
-      alt: 'Four young friends relaxing on cushions and a picnic blanket on a sunlit rooftop terrace at golden hour enjoying colourful mango, berry, and lemon iced teas',
+      alt: 'Friends sitting under rooftop string lights at golden hour holding mango, mint, berry, and lemon summer drinks',
       caption:
         'Golden-hour breaks feel even better when everyone has a chilled, fruit-forward glass suited to the evening breeze.',
     },
@@ -215,7 +215,7 @@ export const ARTICLE_SUMMER: BlogPost = {
     {
       type: 'image',
       src: MEDIA.heroLineup,
-      alt: 'Four ribbed tall glasses of iced milk chai, peach iced tea, mixed berry iced tea, and lemon mint iced tea with condensation and fresh garnishes on a sunlit cream stone surface',
+      alt: 'Four tall ribbed glasses of iced chai, peach, berry, and lemon-mint summer coolers garnished with herbs on stone',
       caption:
         'Tall clear glasses, generous ice, and bright fresh garnishes keep every flavour looking crisp from first pour to last sip.',
     },
@@ -269,16 +269,22 @@ export const ARTICLE_SUMMER: BlogPost = {
         'Curious why colourful iced teas and modern chillers have become such a staple for younger crowds? Read our story on ',
         {
           type: 'link',
-          text: 'why Gen Z loves experimenting with refreshing beverages',
+          text: 'Gen Z beverage trends in India',
           to: '/blog/gen-z-beverage-trends',
         },
         ', or dive into ',
         {
           type: 'link',
-          text: "how India's beloved chai culture evolved into today's modern chillers",
+          text: 'how Indian chai culture evolved into modern chillers',
           to: '/blog/evolution-of-indian-beverages',
         },
-        '.',
+        '. You can also browse more seasonal reads on ',
+        { type: 'link', text: 'the CHILLCHA blog', to: '/blog' },
+        ', explore ',
+        { type: 'link', text: 'our iced chai story', to: '/about' },
+        ', or ',
+        { type: 'link', text: 'reach out to CHILLCHA', to: '/contact' },
+        ' for summer campus events.',
       ],
     },
   ],

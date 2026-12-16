@@ -19,7 +19,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
   authorLocation: 'Bengaluru',
   coverImage: BLOG_MEDIA.genZDrinks,
   coverAlt:
-    'Young friends sitting around a sunlit cream marble café table snapping a photo of colourful iced milk chai, berry iced tea, peach iced tea, and lemon mint tea',
+    'Friends photographing lemon, iced milk chai, berry, and peach iced teas with a smartphone on a marble café table',
   coverCaption:
     'For Gen Z, an afternoon iced tea table is equal parts flavour discovery, hangout ritual, and visual storytelling.',
   accentBarClass: 'bg-berry',
@@ -132,7 +132,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
     {
       type: 'image',
       src: MEDIA.cafeFriends,
-      alt: 'Three smiling young college friends clinking chilled glasses of peach iced tea, iced milk chai, and berry iced tea at a sunlit wooden café table',
+      alt: 'Young friends sharing peach, iced milk chai, and berry refreshing beverages across a wooden table in a café',
       caption:
         'Shared café tables and candid cheers moments power how young audiences discover and recommend new drink flavours to friends.',
     },
@@ -153,7 +153,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
     {
       type: 'image',
       src: '/src/assets/images/drink_berry_blast.jpg',
-      alt: 'Tall clear glass of Berry Blast ruby-pink mixed berry iced tea packed with ice cubes, fresh raspberries, strawberries, and blueberries on a warm cream backdrop',
+      alt: 'Chilled Berry Blast flavoured iced tea packed with ice and fresh berries beside a loose blueberry and raspberry',
       caption:
         'Vibrant colour earned from real berry and hibiscus notes is what makes contemporary iced teas memorable both on the table and on camera.',
       aspect: 'portrait',
@@ -250,7 +250,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
         'If there is one takeaway from Gen Z’s enthusiasm for experimenting with new drinks, it is that refreshment is no longer just a practical checkbox—it is an experience. Young audiences want beverages that look joyful, taste thoughtfully balanced, respect beloved traditions, and still leave room for playfulness. Whether you are planning a sunlit weekend hangout or browsing our ',
         {
           type: 'link',
-          text: 'Summer Drinks Guide',
+          text: 'refreshing summer drinks guide',
           to: '/blog/summer-refreshing-drinks',
         },
         ' for warm-weather ideas, the best glass is always the one that genuinely brightens your day.',
@@ -259,11 +259,15 @@ export const ARTICLE_GEN_Z: BlogPost = {
     {
       type: 'paragraph',
       runs: [
-        'At CHILLCHA, that belief sits behind ',
-        { type: 'link', text: 'our entire brand story', to: '/about' },
+        'That belief sits behind our ',
+        { type: 'link', text: 'CHILLCHA brand story', to: '/about' },
         ': honour the comfort of chai, welcome bold modern flavours, and make every everyday sip worth looking forward to. Ready to step outside your usual order? Browse the ',
-        { type: 'link', text: 'full six-drink collection', to: '/#drinks' },
-        ' and see which glass catches your eye first.',
+        { type: 'link', text: 'flavoured iced tea and iced chai collection', to: '/#drinks' },
+        ', explore more stories on ',
+        { type: 'link', text: 'The Chill Journal blog', to: '/blog' },
+        ', or ',
+        { type: 'link', text: 'contact CHILLCHA', to: '/contact' },
+        ' to pitch a campus pop-up or creator collaboration.',
       ],
     },
   ],

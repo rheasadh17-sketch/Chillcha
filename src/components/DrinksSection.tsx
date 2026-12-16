@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { DRINKS, type DrinkCategory, type DrinkId } from '../data/chillchaData';
+import { AppLink } from '../lib/router';
 import { ResilientImage } from './ResilientImage';
 import { Reveal } from './Reveal';
 
@@ -41,9 +42,22 @@ export function DrinksSection({ onSelectDrink }: DrinksSectionProps) {
                 FIND YOUR PERFECT CHILL.
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-charcoal-soft sm:text-[0.975rem]">
-                Six signature blends spanning creamy iced chai and bright fruit summer coolers—each
-                with its own colour, flavour profile, and mood. Select any drink for full tasting
-                notes.
+                Six signature blends spanning creamy iced chai and bright fruit{' '}
+                <AppLink
+                  to="/blog/summer-refreshing-drinks"
+                  className="font-semibold text-tea underline decoration-tea/40 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                >
+                  summer coolers
+                </AppLink>
+                —each with its own colour, flavour profile, and mood. Select any drink for full
+                tasting notes, or{' '}
+                <AppLink
+                  to="/#quiz"
+                  className="font-semibold text-tea underline decoration-tea/40 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                >
+                  take the vibe quiz
+                </AppLink>
+                .
               </p>
             </div>
 
@@ -134,7 +148,7 @@ export function DrinksSection({ onSelectDrink }: DrinksSectionProps) {
                       onClick={() => onSelectDrink(drink.id)}
                       className={`inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold whitespace-nowrap transition-all duration-200 active:scale-[0.98] ${drink.buttonClass}`}
                     >
-                      Explore
+                      Explore<span className="sr-only"> {drink.name}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </button>
                   </div>

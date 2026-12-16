@@ -12,16 +12,19 @@ const QUICK_ROUTES = [
     title: 'Explore Our Drinks',
     description: 'Browse all six CHILLCHA flavoured iced tea and iced chai blends.',
     to: '/#drinks',
+    ctaLabel: 'Browse all six drinks',
   },
   {
     title: 'About CHILLCHA',
     description: 'Read our story, mission, vision, and brand values.',
     to: '/about',
+    ctaLabel: 'Read the CHILLCHA story',
   },
   {
     title: 'The Chill Journal',
     description: 'Read guides on summer coolers, Gen Z drink trends, and chai culture.',
     to: '/blog',
+    ctaLabel: 'Explore the blog',
   },
 ] as const;
 
@@ -78,7 +81,7 @@ export function ContactPage() {
                   </p>
                 </div>
                 <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-tea">
-                  Visit page
+                  {item.ctaLabel}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-1" />
                 </span>
               </AppLink>

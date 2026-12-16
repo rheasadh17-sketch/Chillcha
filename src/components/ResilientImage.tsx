@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BrandMark } from './BrandMark';
 
 interface ResilientImageProps {
@@ -20,11 +20,17 @@ export function ResilientImage({
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
 
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
+
   if (hasError) {
+    const isDecorative = alt === '';
     return (
       <div
-        role="img"
-        aria-label={alt}
+        role={isDecorative ? undefined : 'img'}
+        aria-label={isDecorative ? undefined : alt}
+        aria-hidden={isDecorative ? true : undefined}
         className={`flex flex-col items-center justify-center gap-3 bg-gradient-to-br ${fallbackGradientClass} p-6 text-center ${className}`}
       >
         <BrandMark className="scale-90 opacity-85" />

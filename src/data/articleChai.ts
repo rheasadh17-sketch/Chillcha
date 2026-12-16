@@ -19,7 +19,7 @@ export const ARTICLE_CHAI: BlogPost = {
   authorLocation: 'Bengaluru',
   coverImage: BLOG_MEDIA.chaiEvolution,
   coverAlt:
-    'Editorial still life contrasting a steaming terracotta kulhad cup of traditional spiced masala chai with whole spices on the left against a tall ribbed clear glass of iced milk chai with swirling cream on the right',
+    'Steaming masala chai in a terracotta kulhad with whole spices beside a ribbed glass of iced milk chai and glass straw',
   coverCaption:
     'Different glass, same soul: the unmistakable comfort of spiced Indian tea seamlessly bridges steaming heritage cups and crisp iced pours.',
   accentBarClass: 'bg-tea',
@@ -99,7 +99,7 @@ export const ARTICLE_CHAI: BlogPost = {
     {
       type: 'image',
       src: MEDIA.cafeFriends,
-      alt: 'Three smiling young Indian college friends clinking chilled glasses of peach iced tea, iced milk chai, and berry iced tea at a sunlit modern café table',
+      alt: 'Three friends clinking iced chai and flavoured iced tea glasses inside a bright café lined with green foliage',
       caption:
         'Modern Indian café culture preserves the warmth of a classic chai meetup while offering bright iced choices for every friend at the table.',
     },
@@ -197,7 +197,7 @@ export const ARTICLE_CHAI: BlogPost = {
     {
       type: 'image',
       src: '/src/assets/images/drink_classic_chill.jpg',
-      alt: 'Tall clear glass of Classic Chill iced milk chai tea with swirling milk ribbons, ice cubes, cinnamon sticks, and star anise on a warm cream backdrop',
+      alt: 'Classic Chill iced milk chai glass showing marbled Assam tea and milk over ice with whole chai spices',
       caption:
         'Swirling chilled milk, bold Assam tea, cinnamon, and star anise bring classic neighbourhood chai cues into a crisp everyday chiller.',
       aspect: 'portrait',
@@ -217,7 +217,7 @@ export const ARTICLE_CHAI: BlogPost = {
         ' while catching up with friends on a sunny Wednesday afternoon. If you want ideas for rotating flavours across warm weeks, check out our ',
         {
           type: 'link',
-          text: 'Summer Drinks Guide',
+          text: 'refreshing summer drinks guide',
           to: '/blog/summer-refreshing-drinks',
         },
         '.',
@@ -235,7 +235,7 @@ export const ARTICLE_CHAI: BlogPost = {
       heading: 'Where classic chai comfort meets playful iced refreshment',
       runs: [
         'Read more about the vision behind ',
-        { type: 'link', text: 'CHILLCHA', to: '/about' },
+        { type: 'link', text: 'CHILLCHA’s iced chai story', to: '/about' },
         ', explore all six signature blends, or take our quick ',
         { type: 'link', text: 'Vibe Quiz', to: '/#quiz' },
         ' to see whether you lean toward cosy chai or crisp fruity iced tea.',
@@ -260,8 +260,12 @@ export const ARTICLE_CHAI: BlogPost = {
         'From a humble terracotta kulhad on a misty morning to a glistening glass of iced chai under golden-hour fairy lights, India’s love affair with tea is simply entering its coolest, most colourful era yet. See how we bring those moments together in ',
         { type: 'link', text: 'the CHILLCHA Experience', to: '/#experience' },
         ' or join the conversation with ',
-        { type: 'link', text: '#ChillWithChillcha', to: '/#community' },
-        '.',
+        { type: 'link', text: '#ChillWithChillcha community', to: '/#community' },
+        '. Explore more beverage culture stories on ',
+        { type: 'link', text: 'The Chill Journal blog', to: '/blog' },
+        ', or ',
+        { type: 'link', text: 'contact our team', to: '/contact' },
+        ' to collaborate on a college fest or café pop-up.',
       ],
     },
   ],

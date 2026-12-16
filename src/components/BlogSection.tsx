@@ -77,7 +77,7 @@ export function BlogSection() {
                       to={`/blog/${post.slug}`}
                       className={`inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold whitespace-nowrap transition-all duration-200 active:scale-[0.98] ${post.buttonClass}`}
                     >
-                      Read More
+                      Read More<span className="sr-only">: {post.title}</span>
                       <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                     </AppLink>
                   </div>

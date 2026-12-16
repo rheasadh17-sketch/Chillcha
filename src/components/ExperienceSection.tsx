@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { MEDIA, type DrinkId } from '../data/chillchaData';
+import { AppLink } from '../lib/router';
 import { ClinkingGlassesIllustration } from './BotanicalAccents';
 import { ResilientImage } from './ResilientImage';
 import { Reveal } from './Reveal';
@@ -32,7 +33,7 @@ export function ExperienceSection({ onSelectDrink }: ExperienceSectionProps) {
             <figure className="group relative min-h-[320px] overflow-hidden rounded-[2rem] bg-charcoal sm:min-h-[400px] lg:col-span-8 lg:h-[440px]">
               <ResilientImage
                 src={MEDIA.summerRooftop}
-                alt="Four young friends relaxing on cushions and a picnic blanket on a sunlit rooftop terrace at golden hour, laughing and holding colourful iced tea glasses"
+                alt="Four friends laughing on patterned cushions and a jute rug on a rooftop terrace at sunset with iced tea glasses"
                 fallbackLabel="Golden Hour Terrace"
                 className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
               />
@@ -57,20 +58,20 @@ export function ExperienceSection({ onSelectDrink }: ExperienceSectionProps) {
 
               <ClinkingGlassesIllustration className="mx-auto my-4 w-44 max-w-full" />
 
-              <a
-                href="#quiz"
+              <AppLink
+                to="/#quiz"
                 className="group inline-flex min-h-[44px] w-fit items-center gap-2 text-sm font-semibold text-charcoal whitespace-nowrap transition-colors duration-150 hover:text-tea-dark"
               >
                 Match a drink to your mood
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-              </a>
+              </AppLink>
             </div>
 
             {/* Row 2 Left: Summer refreshment beverage photography */}
             <figure className="group relative min-h-[300px] overflow-hidden rounded-[2rem] bg-charcoal lg:col-span-4 lg:h-[360px]">
               <ResilientImage
                 src={MEDIA.heroLineup}
-                alt="Close-up of frosted iced tea glasses filled with fresh berries, lemon slices, peach wedges, and mint leaves glistening in warm sunlight"
+                alt="Chilled berry and lemon-mint iced tea glasses with metal straws, fresh berries, lemon slices, and mint in sunlight"
                 fallbackLabel="Summer Refreshment"
                 className="h-full w-full object-cover object-right transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
               />
@@ -88,7 +89,7 @@ export function ExperienceSection({ onSelectDrink }: ExperienceSectionProps) {
             <figure className="group relative min-h-[300px] overflow-hidden rounded-[2rem] bg-charcoal lg:col-span-4 lg:h-[360px]">
               <ResilientImage
                 src={MEDIA.cafeFriends}
-                alt="Three college friends smiling and clinking iced milk chai and fruit iced tea glasses at a sunlit wooden café table"
+                alt="Friends smiling in a plant-filled café while raising chilled glasses of iced chai and fruit iced tea"
                 fallbackLabel="Café Culture"
                 className="h-full w-full object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
               />
@@ -120,7 +121,7 @@ export function ExperienceSection({ onSelectDrink }: ExperienceSectionProps) {
                   <div className="aspect-square overflow-hidden">
                     <ResilientImage
                       src="/src/assets/images/drink_mango_masti.jpg"
-                      alt="Mango Masti iced tea cooler"
+                      alt=""
                       fallbackLabel="Mango Masti"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
@@ -138,7 +139,7 @@ export function ExperienceSection({ onSelectDrink }: ExperienceSectionProps) {
                   <div className="aspect-square overflow-hidden">
                     <ResilientImage
                       src="/src/assets/images/drink_choco_chai.jpg"
-                      alt="Choco Chai iced chocolate spiced chai"
+                      alt=""
                       fallbackLabel="Choco Chai"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />

@@ -453,7 +453,7 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
                         <div className="h-16 w-14 shrink-0 overflow-hidden rounded-xl bg-cream-soft">
                           <ResilientImage
                             src={drink.image}
-                            alt={drink.imageAlt}
+                            alt=""
                             fallbackLabel={drink.name}
                             className="h-full w-full object-cover object-center"
                           />
@@ -529,7 +529,7 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
               to="/blog"
               className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-tea whitespace-nowrap transition-colors hover:text-tea-dark"
             >
-              All Articles
+              All Blog Articles
               <ArrowRight className="h-4 w-4" />
             </AppLink>
           </div>
@@ -574,7 +574,7 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
                       to={`/blog/${related.slug}`}
                       className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-semibold whitespace-nowrap transition-colors duration-150 ${related.buttonClass}`}
                     >
-                      Read More
+                      Read More<span className="sr-only">: {related.title}</span>
                       <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                     </AppLink>
                   </div>

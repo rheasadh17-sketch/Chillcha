@@ -57,8 +57,21 @@ export function ContactSection({ asPage = false }: ContactSectionProps) {
                   )}
                   <p className="mt-4 max-w-md text-sm leading-[1.7] text-charcoal/85 sm:text-[0.95rem]">
                     Planning a college fest, creative collaboration, café pop-up concept, or simply
-                    want to chat about flavoured iced tea and summer coolers? Drop CHILLCHA a note
-                    anytime using the contact details here.
+                    want to chat about{' '}
+                    <AppLink
+                      to="/#drinks"
+                      className="font-semibold text-charcoal underline decoration-charcoal/45 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                    >
+                      flavoured iced tea
+                    </AppLink>{' '}
+                    and{' '}
+                    <AppLink
+                      to="/blog/summer-refreshing-drinks"
+                      className="font-semibold text-charcoal underline decoration-charcoal/45 underline-offset-[3px] transition-colors duration-150 hover:text-tea-dark hover:decoration-tea-dark"
+                    >
+                      summer coolers
+                    </AppLink>
+                    ? Drop CHILLCHA a note anytime using the contact details here.
                   </p>
                 </div>
 
