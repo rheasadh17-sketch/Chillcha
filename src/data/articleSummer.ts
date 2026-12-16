@@ -1,12 +1,14 @@
 import { MEDIA } from './chillchaData';
 import { BLOG_MEDIA, type BlogPost } from './blogTypes';
+import { SEO_PAGES } from './seoMeta';
+
+const SEO = SEO_PAGES['/blog/summer-refreshing-drinks'];
 
 export const ARTICLE_SUMMER: BlogPost = {
-  slug: 'summer-drinks-guide-stay-refreshed-hydrated',
+  slug: 'summer-refreshing-drinks',
   title: 'Refreshing Summer Drinks in India: A Guide to Staying Hydrated',
-  seoTitle: 'Refreshing Summer Drinks India Guide | CHILLCHA Blog',
-  metaDescription:
-    'Your guide to refreshing summer drinks in India—stay hydrated with simple water habits, lemon-mint iced tea, and fruity summer cooler drinks.',
+  seoTitle: SEO.title,
+  metaDescription: SEO.description,
   excerpt:
     'A practical summer drinks guide pairing simple warm-weather hydration habits with crisp lemon-mint, peach, and mango summer cooler drinks.',
   category: 'Seasonal Guides',
@@ -268,13 +270,13 @@ export const ARTICLE_SUMMER: BlogPost = {
         {
           type: 'link',
           text: 'why Gen Z loves experimenting with refreshing beverages',
-          to: '/blog/rise-of-refreshing-beverages-gen-z',
+          to: '/blog/gen-z-beverage-trends',
         },
         ', or dive into ',
         {
           type: 'link',
           text: "how India's beloved chai culture evolved into today's modern chillers",
-          to: '/blog/traditional-chai-to-modern-chillers-india',
+          to: '/blog/evolution-of-indian-beverages',
         },
         '.',
       ],

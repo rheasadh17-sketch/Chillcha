@@ -1,8 +1,11 @@
 import { useMemo } from 'react';
 import { ArrowRight } from 'lucide-react';
+import { SEO_PAGES } from '../data/seoMeta';
 import { AppLink } from '../lib/router';
 import { usePageSeo } from '../lib/seo';
 import { ContactSection } from './ContactSection';
+
+const SEO = SEO_PAGES['/contact'];
 
 const QUICK_ROUTES = [
   {
@@ -27,10 +30,9 @@ export function ContactPage() {
     () => ({
       '@context': 'https://schema.org',
       '@type': 'ContactPage',
-      name: 'Contact CHILLCHA — Refreshing Beverages India & Collabs',
-      description:
-        'Get in touch with CHILLCHA for refreshing beverages in India, campus events, creator collaborations, and general brand enquiries.',
-      url: `${window.location.origin}/contact`,
+      name: SEO.title,
+      description: SEO.description,
+      url: `${window.location.origin}${SEO.path}`,
       mainEntity: {
         '@type': 'Organization',
         name: 'CHILLCHA',
@@ -42,11 +44,11 @@ export function ContactPage() {
   );
 
   usePageSeo({
-    title: 'Contact CHILLCHA — Refreshing Beverages India & Collabs',
-    description:
-      'Get in touch with CHILLCHA for refreshing beverages in India, campus pop-up concepts, creator collaborations, and general brand enquiries.',
-    path: '/contact',
-    type: 'website',
+    title: SEO.title,
+    description: SEO.description,
+    path: SEO.path,
+    image: SEO.image,
+    type: SEO.type,
     keywords: [
       'refreshing beverages India',
       'CHILLCHA contact',

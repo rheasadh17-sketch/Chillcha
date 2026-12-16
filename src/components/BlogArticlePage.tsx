@@ -240,6 +240,7 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
           description: 'The CHILLCHA blog article you are looking for could not be found.',
           path: `/blog/${slug}`,
           type: 'website',
+          robots: 'noindex, follow',
         }
   );
 

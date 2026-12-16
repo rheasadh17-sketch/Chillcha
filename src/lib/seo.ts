@@ -9,6 +9,7 @@ interface PageSeoOptions {
   publishedTime?: string;
   section?: string;
   keywords?: string[];
+  robots?: string;
   jsonLd?: Record<string, unknown>;
 }
 
@@ -48,6 +49,7 @@ export function usePageSeo({
   publishedTime,
   section,
   keywords,
+  robots,
   jsonLd,
 }: PageSeoOptions) {
   useEffect(() => {
@@ -63,6 +65,12 @@ export function usePageSeo({
       upsertMeta('name', 'keywords', keywords.join(', '));
     } else {
       removeMeta('name', 'keywords');
+    }
+
+    if (robots) {
+      upsertMeta('name', 'robots', robots);
+    } else {
+      removeMeta('name', 'robots');
     }
 
     upsertMeta('property', 'og:type', type);
@@ -101,5 +109,5 @@ export function usePageSeo({
     } else if (script) {
       script.remove();
     }
-  }, [title, description, path, image, type, publishedTime, section, keywords, jsonLd]);
+  }, [title, description, path, image, type, publishedTime, section, keywords, robots, jsonLd]);
 }

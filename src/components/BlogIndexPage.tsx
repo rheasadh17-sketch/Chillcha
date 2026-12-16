@@ -5,9 +5,12 @@ import {
   BLOG_POSTS,
   type BlogCategory,
 } from '../data/blogData';
+import { SEO_PAGES } from '../data/seoMeta';
 import { AppLink } from '../lib/router';
 import { usePageSeo } from '../lib/seo';
 import { ResilientImage } from './ResilientImage';
+
+const SEO = SEO_PAGES['/blog'];
 
 export function BlogIndexPage() {
   const [selectedCategory, setSelectedCategory] = useState<'all' | BlogCategory>('all');
@@ -17,8 +20,8 @@ export function BlogIndexPage() {
       '@context': 'https://schema.org',
       '@type': 'Blog',
       name: 'The Chill Journal — CHILLCHA Blog',
-      description:
-        'Articles and guides on refreshing beverages, Gen Z drink trends, summer hydration, and Indian chai culture.',
+      description: SEO.description,
+      url: `${window.location.origin}${SEO.path}`,
       publisher: {
         '@type': 'Organization',
         name: 'CHILLCHA',
@@ -39,12 +42,11 @@ export function BlogIndexPage() {
   );
 
   usePageSeo({
-    title: 'CHILLCHA Blog — Summer Coolers India & Beverage Guides',
-    description:
-      'Explore CHILLCHA stories on summer coolers in India, Gen Z beverage trends, flavoured iced tea, and India’s evolving chai culture.',
-    path: '/blog',
-    image: BLOG_POSTS[0].coverImage,
-    type: 'website',
+    title: SEO.title,
+    description: SEO.description,
+    path: SEO.path,
+    image: SEO.image,
+    type: SEO.type,
     keywords: [
       'summer coolers India',
       'CHILLCHA blog',

@@ -1,12 +1,14 @@
 import { MEDIA } from './chillchaData';
 import { BLOG_MEDIA, type BlogPost } from './blogTypes';
+import { SEO_PAGES } from './seoMeta';
+
+const SEO = SEO_PAGES['/blog/evolution-of-indian-beverages'];
 
 export const ARTICLE_CHAI: BlogPost = {
-  slug: 'traditional-chai-to-modern-chillers-india',
+  slug: 'evolution-of-indian-beverages',
   title: 'Indian Chai Culture: From Traditional Chai to Modern Chillers',
-  seoTitle: 'Indian Chai Culture: Traditional to Iced | CHILLCHA Blog',
-  metaDescription:
-    'Explore Indian chai culture from steaming terracotta kulhad masala chai to iced milk chai in India, fruity iced teas, and chocolate chai chillers.',
+  seoTitle: SEO.title,
+  metaDescription: SEO.description,
   excerpt:
     'A journey from steaming roadside kulhads to sleek, ice-clinking glasses—exploring how Indian chai culture embraces iced milk chai and modern chillers.',
   category: 'Chai Heritage',
@@ -135,7 +137,7 @@ export const ARTICLE_CHAI: BlogPost = {
         {
           type: 'link',
           text: 'why Gen Z loves experimenting with new refreshing beverages',
-          to: '/blog/rise-of-refreshing-beverages-gen-z',
+          to: '/blog/gen-z-beverage-trends',
         },
         ', younger audiences gravitate toward drinks that honour authentic roots while still feeling fresh, playful, and worth sharing with friends.',
       ],
@@ -216,7 +218,7 @@ export const ARTICLE_CHAI: BlogPost = {
         {
           type: 'link',
           text: 'Summer Drinks Guide',
-          to: '/blog/summer-drinks-guide-stay-refreshed-hydrated',
+          to: '/blog/summer-refreshing-drinks',
         },
         '.',
       ],

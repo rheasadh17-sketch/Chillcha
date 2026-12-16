@@ -1,18 +1,19 @@
 import { useMemo } from 'react';
-import { MEDIA } from '../data/chillchaData';
+import { SEO_PAGES } from '../data/seoMeta';
 import { usePageSeo } from '../lib/seo';
 import { AboutSection } from './AboutSection';
 import { WhyChillchaSection } from './WhyChillchaSection';
+
+const SEO = SEO_PAGES['/about'];
 
 export function AboutPage() {
   const jsonLd = useMemo(
     () => ({
       '@context': 'https://schema.org',
       '@type': 'AboutPage',
-      name: 'About CHILLCHA — Iced Chai India & Our Modern Tea Story',
-      description:
-        'Meet CHILLCHA—celebrating traditional Indian chai culture while crafting iced chai in India and flavoured iced teas made for modern hangouts.',
-      url: `${window.location.origin}/about`,
+      name: SEO.title,
+      description: SEO.description,
+      url: `${window.location.origin}${SEO.path}`,
       mainEntity: {
         '@type': 'Organization',
         name: 'CHILLCHA',
@@ -23,12 +24,11 @@ export function AboutPage() {
   );
 
   usePageSeo({
-    title: 'About CHILLCHA — Iced Chai India & Modern Tea Story',
-    description:
-      'Meet CHILLCHA — celebrating Indian chai culture while crafting iced chai in India and flavoured iced teas made for refreshing everyday hangouts.',
-    path: '/about',
-    image: MEDIA.cafeFriends,
-    type: 'website',
+    title: SEO.title,
+    description: SEO.description,
+    path: SEO.path,
+    image: SEO.image,
+    type: SEO.type,
     keywords: [
       'iced chai India',
       'Indian chai culture',

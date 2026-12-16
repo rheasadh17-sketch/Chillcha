@@ -4,6 +4,7 @@
  */
 
 import { useMemo, useState } from 'react';
+import { ArrowLeft } from 'lucide-react';
 import { AboutPage } from './components/AboutPage';
 import { AboutSection } from './components/AboutSection';
 import { BlogArticlePage } from './components/BlogArticlePage';
@@ -21,8 +22,11 @@ import { Navbar } from './components/Navbar';
 import { QuizSection } from './components/QuizSection';
 import { WhyChillchaSection } from './components/WhyChillchaSection';
 import { DRINKS, type DrinkId } from './data/chillchaData';
-import { RouterProvider, useRouter } from './lib/router';
+import { SEO_PAGES } from './data/seoMeta';
+import { AppLink, RouterProvider, useRouter } from './lib/router';
 import { usePageSeo } from './lib/seo';
+
+const HOME_SEO = SEO_PAGES['/'];
 
 function HomePage({ onSelectDrink }: { onSelectDrink: (id: DrinkId) => void }) {
   const jsonLd = useMemo(
@@ -30,19 +34,18 @@ function HomePage({ onSelectDrink }: { onSelectDrink: (id: DrinkId) => void }) {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'CHILLCHA',
-      description:
-        'Discover CHILLCHA — flavoured iced tea in India, iced chai blends, and refreshing beverages crafted for modern hangouts.',
+      description: HOME_SEO.description,
       url: window.location.origin,
     }),
     []
   );
 
   usePageSeo({
-    title: 'CHILLCHA — Flavoured Iced Tea India & Iced Chai Blends',
-    description:
-      'Discover CHILLCHA — flavoured iced tea in India, iced chai blends, and refreshing beverages. Explore six summer coolers, take the vibe quiz, and sip.',
-    path: '/',
-    type: 'website',
+    title: HOME_SEO.title,
+    description: HOME_SEO.description,
+    path: HOME_SEO.path,
+    image: HOME_SEO.image,
+    type: HOME_SEO.type,
     keywords: [
       'flavoured iced tea India',
       'iced chai India',
@@ -68,6 +71,44 @@ function HomePage({ onSelectDrink }: { onSelectDrink: (id: DrinkId) => void }) {
   );
 }
 
+function NotFoundPage({ pathname }: { pathname: string }) {
+  usePageSeo({
+    title: 'Page Not Found | CHILLCHA',
+    description: 'The CHILLCHA page you requested could not be found.',
+    path: pathname,
+    type: 'website',
+    robots: 'noindex, follow',
+  });
+
+  return (
+    <section className="mx-auto max-w-3xl px-5 py-24 text-center sm:px-8 lg:py-32">
+      <p className="text-sm font-semibold text-tea">CHILLCHA</p>
+      <h1 className="mt-3 text-4xl font-bold tracking-tight text-charcoal sm:text-5xl text-balance">
+        PAGE NOT FOUND.
+      </h1>
+      <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-charcoal-soft sm:text-base">
+        We couldn&apos;t find that page. Head back home to explore our six signature drinks or
+        browse The Chill Journal.
+      </p>
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+        <AppLink
+          to="/"
+          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-tea px-6 py-3 text-sm font-semibold text-cream whitespace-nowrap transition-colors duration-150 hover:bg-tea-dark"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          Back to Home
+        </AppLink>
+        <AppLink
+          to="/blog"
+          className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-charcoal/25 px-6 py-3 text-sm font-semibold text-charcoal whitespace-nowrap transition-colors duration-150 hover:bg-charcoal/5"
+        >
+          Read the Blog
+        </AppLink>
+      </div>
+    </section>
+  );
+}
+
 function AppShell() {
   const { pathname } = useRouter();
   const [selectedDrinkId, setSelectedDrinkId] = useState<DrinkId | null>(null);
@@ -77,7 +118,9 @@ function AppShell() {
     : null;
 
   let pageContent;
-  if (pathname === '/about') {
+  if (pathname === '/') {
+    pageContent = <HomePage onSelectDrink={setSelectedDrinkId} />;
+  } else if (pathname === '/about') {
     pageContent = <AboutPage />;
   } else if (pathname === '/contact') {
     pageContent = <ContactPage />;
@@ -93,7 +136,7 @@ function AppShell() {
     }
     pageContent = <BlogArticlePage key={blogSlug} slug={blogSlug} onSelectDrink={setSelectedDrinkId} />;
   } else {
-    pageContent = <HomePage onSelectDrink={setSelectedDrinkId} />;
+    pageContent = <NotFoundPage pathname={pathname} />;
   }
 
   return (

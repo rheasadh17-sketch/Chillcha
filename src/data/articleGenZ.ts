@@ -1,12 +1,14 @@
 import { MEDIA } from './chillchaData';
 import { BLOG_MEDIA, type BlogPost } from './blogTypes';
+import { SEO_PAGES } from './seoMeta';
+
+const SEO = SEO_PAGES['/blog/gen-z-beverage-trends'];
 
 export const ARTICLE_GEN_Z: BlogPost = {
-  slug: 'rise-of-refreshing-beverages-gen-z',
+  slug: 'gen-z-beverage-trends',
   title: 'Gen Z Beverage Trends in India: Why Young Drinkers Love New Drinks',
-  seoTitle: 'Gen Z Beverage Trends India: New Drinks | CHILLCHA Blog',
-  metaDescription:
-    'Explore Gen Z beverage trends in India—from trending iced tea flavours and iced milk chai to why young drinkers love experimenting with new drinks.',
+  seoTitle: SEO.title,
+  metaDescription: SEO.description,
   excerpt:
     'The rise of refreshing beverages: discover why younger drinkers in India are skipping predictable sodas for trending iced tea flavours and spiced milk chillers.',
   category: 'Youth Culture',
@@ -178,7 +180,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
         {
           type: 'link',
           text: "how India's beverage culture is evolving from traditional chai to modern chillers",
-          to: '/blog/traditional-chai-to-modern-chillers-india',
+          to: '/blog/evolution-of-indian-beverages',
         },
         '. The same playful spirit applies to seasonal fruit: juicy mango feels like childhood summer vacations, yet layering it beneath chilled brewed tea gives it an effortless café-ready edge.',
       ],
@@ -249,7 +251,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
         {
           type: 'link',
           text: 'Summer Drinks Guide',
-          to: '/blog/summer-drinks-guide-stay-refreshed-hydrated',
+          to: '/blog/summer-refreshing-drinks',
         },
         ' for warm-weather ideas, the best glass is always the one that genuinely brightens your day.',
       ],

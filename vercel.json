@@ -1,8 +1,31 @@
 {
-  "rewrites": [
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
     {
-      "source": "/((?!assets/|src/assets/|.*\\..*).*)",
-      "destination": "/index.html"
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/rise-of-refreshing-beverages-gen-z",
+      "destination": "/blog/gen-z-beverage-trends",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/summer-drinks-guide-stay-refreshed-hydrated",
+      "destination": "/blog/summer-refreshing-drinks",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/traditional-chai-to-modern-chillers-india",
+      "destination": "/blog/evolution-of-indian-beverages",
+      "statusCode": 301
     }
   ]
 }

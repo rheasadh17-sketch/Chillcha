@@ -11,6 +11,7 @@ import {
   Youtube,
 } from 'lucide-react';
 import { COMMUNITY_POSTS, DRINKS, type CommunityPost, type DrinkId } from '../data/chillchaData';
+import { AppLink } from '../lib/router';
 import { MintSprigAccent } from './BotanicalAccents';
 import { ResilientImage } from './ResilientImage';
 import { Reveal } from './Reveal';
@@ -172,27 +173,27 @@ export function CommunitySection({ onSelectDrink }: CommunitySectionProps) {
               </button>
 
               <div className="flex items-center gap-2">
-                <a
-                  href="#contact"
+                <AppLink
+                  to="/contact"
                   aria-label="Instagram placeholder link"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <Instagram className="h-4 w-4" />
-                </a>
-                <a
-                  href="#contact"
+                </AppLink>
+                <AppLink
+                  to="/contact"
                   aria-label="Threads placeholder link"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <AtSign className="h-4 w-4" />
-                </a>
-                <a
-                  href="#contact"
+                </AppLink>
+                <AppLink
+                  to="/contact"
                   aria-label="YouTube placeholder link"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-charcoal/20 text-charcoal transition-colors duration-150 hover:border-charcoal hover:bg-charcoal hover:text-cream"
                 >
                   <Youtube className="h-4 w-4" />
-                </a>
+                </AppLink>
               </div>
             </div>
           </div>

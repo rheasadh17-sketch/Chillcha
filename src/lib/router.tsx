@@ -9,6 +9,8 @@ import {
   type ReactNode,
 } from 'react';
 
+import { LEGACY_REDIRECTS } from '../data/seoMeta';
+
 interface RouterContextValue {
   pathname: string;
   hash: string;
@@ -19,8 +21,10 @@ const RouterContext = createContext<RouterContextValue | null>(null);
 
 function normalizePath(raw: string): string {
   if (!raw || raw === '/') return '/';
-  const cleaned = raw.replace(/\/+$/, '');
-  return cleaned === '' ? '/' : cleaned;
+  let cleaned = raw.trim().replace(/\/+$/, '').toLowerCase();
+  if (cleaned === '') cleaned = '/';
+  const redirected = LEGACY_REDIRECTS[cleaned];
+  return redirected ?? cleaned;
 }
 
 function scrollToHashOrTop(hash: string, smooth: boolean) {
@@ -47,9 +51,23 @@ export function RouterProvider({ children }: { children: ReactNode }) {
   }));
 
   useEffect(() => {
+    const canonical = normalizePath(window.location.pathname);
+    if (window.location.pathname !== canonical) {
+      window.history.replaceState(
+        null,
+        '',
+        `${canonical}${window.location.search}${window.location.hash}`
+      );
+    }
+  }, [locationState.pathname]);
+
+  useEffect(() => {
     const onPopState = () => {
       const nextPath = normalizePath(window.location.pathname);
       const nextHash = window.location.hash;
+      if (window.location.pathname !== nextPath) {
+        window.history.replaceState(null, '', `${nextPath}${window.location.search}${nextHash}`);
+      }
       setLocationState({ pathname: nextPath, hash: nextHash });
       window.requestAnimationFrame(() => {
         scrollToHashOrTop(nextHash, false);
@@ -62,7 +80,7 @@ export function RouterProvider({ children }: { children: ReactNode }) {
 
   const navigate = useCallback((to: string) => {
     if (to.startsWith('#')) {
-      const targetUrl = `${window.location.pathname}${to}`;
+      const targetUrl = `${normalizePath(window.location.pathname)}${to}`;
       window.history.pushState(null, '', targetUrl);
       setLocationState((prev) => ({ ...prev, hash: to }));
       scrollToHashOrTop(to, true);
