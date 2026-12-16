@@ -39,7 +39,7 @@ export function Footer() {
           {/* Navigation links */}
           <div className="grid grid-cols-2 gap-8 md:col-span-4">
             <div>
-              <h3 className="text-sm font-semibold tracking-wide text-cream">Explore</h3>
+              <h2 className="text-sm font-semibold tracking-wide text-cream">Explore</h2>
               <ul className="mt-4 space-y-2.5 text-sm tracking-[0.01em] text-cream/75">
                 {FOOTER_LINKS_PRIMARY.map((link) => (
                   <li key={link.to}>
@@ -55,7 +55,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h3 className="text-sm font-semibold tracking-wide text-cream">Brand</h3>
+              <h2 className="text-sm font-semibold tracking-wide text-cream">Brand</h2>
               <ul className="mt-4 space-y-2.5 text-sm tracking-[0.01em] text-cream/75">
                 {FOOTER_LINKS_SECONDARY.map((link) => (
                   <li key={link.to}>
@@ -73,7 +73,7 @@ export function Footer() {
 
           {/* Social links */}
           <div className="md:col-span-3">
-            <h3 className="text-sm font-semibold tracking-wide text-cream">Follow the Vibe</h3>
+            <h2 className="text-sm font-semibold tracking-wide text-cream">Follow the Vibe</h2>
             <p className="mt-4 text-sm tracking-[0.01em] text-cream/75">
               @chillchaclub <span aria-hidden="true">·</span> #ChillWithChillcha
             </p>

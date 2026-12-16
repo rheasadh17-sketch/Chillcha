@@ -39,7 +39,7 @@ export function ContactSection({ asPage = false }: ContactSectionProps) {
           </AppLink>
         )}
 
-        <Reveal>
+        <Reveal immediate={asPage}>
           <div className="rounded-[2.25rem] bg-peach p-7 text-charcoal sm:p-11 lg:p-14">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
               {/* Left: Intro & enquiry info */}

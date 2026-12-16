@@ -245,7 +245,7 @@ export function CommunitySection({ onSelectDrink }: CommunitySectionProps) {
             className="animate-backdrop-in fixed inset-0 bg-charcoal/65 backdrop-blur-[2px]"
           />
 
-          <div className="animate-step-in relative z-10 grid w-full max-w-4xl grid-cols-1 overflow-hidden rounded-[2rem] bg-cream shadow-2xl md:grid-cols-12">
+          <div className="animate-step-in relative z-10 grid max-h-[90vh] w-full max-w-4xl grid-cols-1 overflow-y-auto rounded-[2rem] bg-cream shadow-2xl md:grid-cols-12 md:overflow-hidden">
             <div className="aspect-square bg-cream-soft md:col-span-6">
               <PostVisual post={activePost} isModal />
             </div>

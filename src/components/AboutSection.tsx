@@ -28,6 +28,8 @@ interface AboutSectionProps {
 }
 
 export function AboutSection({ asPage = false }: AboutSectionProps) {
+  const PillarHeading = asPage ? 'h2' : 'h3';
+
   return (
     <section
       id="about"
@@ -44,7 +46,7 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
           </AppLink>
         )}
 
-        <Reveal>
+        <Reveal immediate={asPage}>
           <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-14">
             {/* Left: Authentic lifestyle café photograph */}
             <div className="flex flex-col lg:col-span-6">
@@ -154,9 +156,9 @@ export function AboutSection({ asPage = false }: AboutSectionProps) {
                 <span className="font-display text-lg font-bold text-tea tabular-nums">
                   {pillar.index}
                 </span>
-                <h3 className="mt-2 text-xl font-bold tracking-tight text-charcoal">
+                <PillarHeading className="mt-2 text-xl font-bold tracking-tight text-charcoal">
                   {pillar.title}
-                </h3>
+                </PillarHeading>
                 {'meta' in pillar && (
                   <p className="mt-2 text-xs font-semibold text-tea leading-relaxed">
                     {pillar.meta}

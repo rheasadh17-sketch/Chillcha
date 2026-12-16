@@ -3,13 +3,15 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 interface RevealProps {
   children: ReactNode;
   className?: string;
+  immediate?: boolean;
 }
 
-export function Reveal({ children, className = '' }: RevealProps) {
+export function Reveal({ children, className = '', immediate = false }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(immediate);
 
   useEffect(() => {
+    if (immediate) return;
     const node = ref.current;
     if (!node) return;
 
@@ -37,7 +39,7 @@ export function Reveal({ children, className = '' }: RevealProps) {
       observer.disconnect();
       window.clearTimeout(safetyTimer);
     };
-  }, []);
+  }, [immediate]);
 
   return (
     <div

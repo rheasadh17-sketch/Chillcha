@@ -550,9 +550,9 @@ export function BlogArticlePage({ slug, onSelectDrink }: BlogArticlePageProps) {
 
               <div className="rounded-[1.75rem] bg-tea p-6 text-cream">
                 <p className="text-xs font-semibold text-cream/90">Find Your Chill</p>
-                <h2 className="mt-2 text-xl font-bold leading-snug tracking-tight text-balance">
+                <p className="mt-2 font-display text-xl font-bold leading-snug tracking-tight text-balance">
                   WHAT&apos;S YOUR CHILLCHA VIBE?
-                </h2>
+                </p>
                 <p className="mt-2 text-xs leading-relaxed text-cream/85">
                   Take our four-question quiz to match your mood with one of six signature drinks.
                 </p>
