@@ -1,0 +1,6 @@
+{
+  "name": "CHILLCHA",
+  "description": "CHILLCHA — Sip. Chill. Repeat. A colourful contemporary tea and refreshing beverage brand blending traditional chai culture with modern iced tea experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
