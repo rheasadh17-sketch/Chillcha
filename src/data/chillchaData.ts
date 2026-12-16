@@ -572,11 +572,11 @@ export const COMMUNITY_POSTS: CommunityPost[] = [
 ];
 
 export const NAV_LINKS = [
-  { label: 'About', href: '#about', id: 'about' },
-  { label: 'Drinks', href: '#drinks', id: 'drinks' },
-  { label: 'Experience', href: '#experience', id: 'experience' },
-  { label: 'Community', href: '#community', id: 'community' },
-  { label: 'Contact', href: '#contact', id: 'contact' },
+  { label: 'About', to: '/#about', id: 'about' },
+  { label: 'Drinks', to: '/#drinks', id: 'drinks' },
+  { label: 'Experience', to: '/#experience', id: 'experience' },
+  { label: 'Blog', to: '/blog', id: 'blog' },
+  { label: 'Contact', to: '/#contact', id: 'contact' },
 ] as const;
 
 export function calculateQuizResult(answers: Record<string, string>): Drink {

@@ -19,7 +19,7 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="bg-cream pb-20 pt-4 sm:pb-24 lg:pb-28">
+    <section id="contact" className="bg-cream py-20 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <Reveal>
           <div className="rounded-[2.25rem] bg-peach p-7 text-charcoal sm:p-11 lg:p-14">

@@ -1,0 +1,266 @@
+import { MEDIA } from './chillchaData';
+import { BLOG_MEDIA, type BlogPost } from './blogTypes';
+
+export const ARTICLE_GEN_Z: BlogPost = {
+  slug: 'rise-of-refreshing-beverages-gen-z',
+  title: 'The Rise of Refreshing Beverages: Why Gen Z Loves Experimenting with New Drinks',
+  seoTitle: 'Why Gen Z Loves Refreshing Drinks | CHILLCHA Blog',
+  metaDescription:
+    'Discover why Gen Z is reshaping the beverage industry with flavoured iced teas, iced milk chai, bold aesthetics, and mood-based drink choices.',
+  excerpt:
+    'From colourful iced teas to spiced milk chillers, discover why younger drinkers are skipping predictable sodas in favour of expressive, flavour-first sips.',
+  category: 'Youth Culture',
+  publishedDate: 'December 15, 2026',
+  publishedIso: '2026-12-15',
+  readTime: '6 min read',
+  author: 'CHILLCHA Editorial Team',
+  authorLocation: 'Bengaluru',
+  coverImage: BLOG_MEDIA.genZDrinks,
+  coverAlt:
+    'Young friends sitting around a sunlit cream marble café table snapping a photo of colourful iced milk chai, berry iced tea, peach iced tea, and lemon mint tea',
+  coverCaption:
+    'For Gen Z, an afternoon iced tea table is equal parts flavour discovery, hangout ritual, and visual storytelling.',
+  accentBarClass: 'bg-berry',
+  buttonClass: 'bg-berry text-charcoal hover:bg-berry-deep',
+  featuredDrinkIds: ['berry-blast', 'peach-please'],
+  keywords: [
+    'refreshing beverages',
+    'Gen Z drink trends',
+    'flavoured iced tea',
+    'modern beverage industry',
+    'youth lifestyle',
+    'iced milk tea',
+    'café culture',
+    'cold drinks for young adults',
+  ],
+  blocks: [
+    {
+      type: 'paragraph',
+      runs: [
+        'Walk into any college campus, neighbourhood café, or weekend pop-up market today and glance at what people are carrying in their hands. A decade ago, the answer was fairly predictable: a dark fizzy cola, a plain cup of coffee, or the occasional carton of orange juice. Today, the table looks completely different. Glasses glow in shades of amber peach, ruby berry, sunlit mango, bright lemon-mint, and swirling caramel-toned iced chai.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'That shift is not a passing coincidence. It is one of the defining stories in the ',
+        { type: 'strong', text: 'modern beverage industry' },
+        '. Driven by Gen Z consumers, college students, and young professionals, the demand for ',
+        { type: 'strong', text: 'refreshing beverages' },
+        ' with genuine personality has transformed how drinks are imagined, mixed, photographed, and shared. Here is a closer look at why younger audiences love experimenting with new drinks—and how flavoured iced tea and contemporary chai fit right into the centre of that movement.',
+      ],
+    },
+    {
+      type: 'heading',
+      id: 'beyond-boring-defaults',
+      text: '1. Moving Beyond Predictable, One-Note Defaults',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Growing up surrounded by endless choice in music playlists, streetwear, and streaming shows taught Gen Z to expect variety everywhere else too. When it comes to ',
+        { type: 'strong', text: 'cold drinks for young adults' },
+        ', reaching for the exact same sugary soda every afternoon simply feels uninspired.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Instead, younger drinkers look for layered flavours—combinations that give the palate something interesting to notice from the first sip to the last. Think of crisp brewed tea lifted by juicy ripe fruit, or familiar roasted spices cooled down over clinking ice. A drink like ',
+        { type: 'drink', text: 'Berry Blast', drinkId: 'berry-blast' },
+        ' brings bright raspberry, strawberry, and blueberry together with a lively tangy snap, while ',
+        { type: 'drink', text: 'Peach Please', drinkId: 'peach-please' },
+        ' pairs smooth amber tea with soft orchard sweetness and a whisper of garden mint. Both feel instantly approachable yet far more exciting than a flat, single-note beverage.',
+      ],
+    },
+    {
+      type: 'subheading',
+      text: 'The appeal of "small daily upgrades"',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Many young people refer to a favourite afternoon drink as their "little treat"—an affordable, joyful pause tucked between lectures, internship commutes, or long hours in front of a laptop. Experimenting with a new flavour turns an ordinary Tuesday into a tiny moment of novelty. You do not need a grand occasion or a big budget to swap your usual cup for a golden ',
+        { type: 'drink', text: 'Mango Masti', drinkId: 'mango-masti' },
+        ' or an indulgent ',
+        { type: 'drink', text: 'Choco Chai', drinkId: 'choco-chai' },
+        '.',
+      ],
+    },
+    {
+      type: 'heading',
+      id: 'drinks-as-self-expression',
+      text: '2. Drinks Have Become a Form of Self-Expression',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'In ',
+        { type: 'strong', text: 'youth lifestyle' },
+        ' culture, what you sip often reflects your mood almost as clearly as the headphones around your neck or the tote bag on your shoulder. Ordering has become personal, playful, and surprisingly expressive. Someone craving a calm, comforting reset might gravitate toward creamy ',
+        { type: 'drink', text: 'Classic Chill', drinkId: 'classic-chill' },
+        ', while a friend gearing up for an energetic studio session might reach straight for zesty ',
+        { type: 'drink', text: 'Lemon Zing', drinkId: 'lemon-zing' },
+        '.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Notice how often group chats joke about a friend being "an iced peach tea person" or "strictly a masala chai loyalist." Those lighthearted labels show that ',
+        { type: 'strong', text: 'Gen Z drink trends' },
+        ' are deeply tied to identity and mood matching. That is also why interactive discovery—like our quick ',
+        { type: 'link', text: 'CHILLCHA Vibe Quiz', to: '/#quiz' },
+        '—resonates so strongly: choosing a drink feels more like picking a vibe for the afternoon than ticking an item off a menu.',
+      ],
+    },
+    {
+      type: 'heading',
+      id: 'visual-culture-and-social-discovery',
+      text: '3. Visual Appeal and the Power of Social Feeds',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'People have always tasted with their eyes first, and short-form video platforms simply turned the volume up. On Instagram Reels and campus stories, the most memorable beverages look effortlessly vibrant in natural daylight. Picture the slow cascade of chilled milk swirling into amber Assam tea, glistening droplets of condensation rolling down a ribbed glass, or sliced citrus wheels catching the late-afternoon sun.',
+      ],
+    },
+    {
+      type: 'image',
+      src: MEDIA.cafeFriends,
+      alt: 'Three smiling young college friends clinking chilled glasses of peach iced tea, iced milk chai, and berry iced tea at a sunlit wooden café table',
+      caption:
+        'Shared café tables and candid cheers moments power how young audiences discover and recommend new drink flavours to friends.',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Crucially, Gen Z can spot inauthentic gimmicks right away. A neon-coloured drink that looks loud on camera but tastes artificial rarely earns a second visit. The brands winning lasting loyalty are the ones where real colour comes from real flavour cues—juicy fruit infusions, fragrant mint leaves, ruby hibiscus, toasted cocoa, and deeply brewed tea.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Social discovery also turns trying a new drink into a shared hangout. One friend spots a colourful pour in the ',
+        { type: 'link', text: 'CHILLCHA Chill Club community', to: '/#community' },
+        ', sends it to the group chat, and suddenly four people are ordering four different glasses so everyone can pass them around and trade tasting notes.',
+      ],
+    },
+    {
+      type: 'image',
+      src: '/src/assets/images/drink_berry_blast.jpg',
+      alt: 'Tall clear glass of Berry Blast ruby-pink mixed berry iced tea packed with ice cubes, fresh raspberries, strawberries, and blueberries on a warm cream backdrop',
+      caption:
+        'Vibrant colour earned from real berry and hibiscus notes is what makes contemporary iced teas memorable both on the table and on camera.',
+      aspect: 'portrait',
+    },
+    {
+      type: 'heading',
+      id: 'nostalgia-meets-modern-twists',
+      text: '4. Nostalgia Reimagined for Modern Palates',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Experimentation does not mean throwing away the flavours people grew up loving. In fact, some of the biggest hits in ',
+        { type: 'strong', text: 'flavoured iced tea' },
+        ' and ',
+        { type: 'strong', text: 'iced milk tea' },
+        ' succeed precisely because they bridge familiar nostalgia with a fresh, contemporary format. A warm whiff of cardamom or cinnamon feels instantly reassuring; pouring it over plenty of ice with a crisp, smooth finish makes it exciting for a generation living in fast-moving, sun-drenched cities.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'We explore that cultural leap in greater depth in our feature on ',
+        {
+          type: 'link',
+          text: "how India's beverage culture is evolving from traditional chai to modern chillers",
+          to: '/blog/traditional-chai-to-modern-chillers-india',
+        },
+        '. The same playful spirit applies to seasonal fruit: juicy mango feels like childhood summer vacations, yet layering it beneath chilled brewed tea gives it an effortless café-ready edge.',
+      ],
+    },
+    {
+      type: 'heading',
+      id: 'socialising-around-cafe-culture',
+      text: '5. A New Era of Relaxed, Daytime Café Culture',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'Across campuses and creative neighbourhoods, ',
+        { type: 'strong', text: 'café culture' },
+        ' has become the default living room for young adults. Friends meet up for coworking afternoons, post-exam debriefs, playlist swaps, and golden-hour terrace conversations. In all of those settings, a tall chilled tea cooler is the ideal companion: refreshing, social, easy to sip slowly, and welcoming to everyone at the table.',
+      ],
+    },
+    {
+      type: 'list',
+      items: [
+        {
+          lead: 'All-day versatility: ',
+          runs: [
+            'From a creamy spiced chai in the morning to a crisp lemon-mint cooler during a warm afternoon walk, one lineup adapts effortlessly across the clock.',
+          ],
+        },
+        {
+          lead: 'Curiosity over routine: ',
+          runs: [
+            'Many young consumers keep a trusted favourite for busy days and rotate through seasonal or fruity picks whenever they want a fresh surprise.',
+          ],
+        },
+        {
+          lead: 'Brand personality matters: ',
+          runs: [
+            'Warm colours, playful naming, honest storytelling, and an inviting visual world make a beverage brand feel like a friend rather than a corporate carton.',
+          ],
+        },
+        {
+          lead: 'Shared tasting rituals: ',
+          runs: [
+            'Ordering across a varied menu sparks instant conversation—comparing favourite pairings, sweetness levels, and the best moments to enjoy each blend.',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'callout',
+      kicker: 'Try something new today',
+      heading: 'Curious which flavour matches your current mood?',
+      runs: [
+        'Answer four quick questions about your favourite tastes, fruits, and vibes to discover your personal match across all six ',
+        { type: 'link', text: 'CHILLCHA drinks', to: '/#drinks' },
+        '.',
+      ],
+      ctaLabel: 'Take the Vibe Quiz',
+      ctaTo: '/#quiz',
+    },
+    {
+      type: 'heading',
+      id: 'what-this-means-for-the-future',
+      text: '6. Where Refreshing Beverages Go Next',
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'If there is one takeaway from Gen Z’s enthusiasm for experimenting with new drinks, it is that refreshment is no longer just a practical checkbox—it is an experience. Young audiences want beverages that look joyful, taste thoughtfully balanced, respect beloved traditions, and still leave room for playfulness. Whether you are planning a sunlit weekend hangout or browsing our ',
+        {
+          type: 'link',
+          text: 'Summer Drinks Guide',
+          to: '/blog/summer-drinks-guide-stay-refreshed-hydrated',
+        },
+        ' for warm-weather ideas, the best glass is always the one that genuinely brightens your day.',
+      ],
+    },
+    {
+      type: 'paragraph',
+      runs: [
+        'At CHILLCHA, that belief sits behind ',
+        { type: 'link', text: 'our entire brand story', to: '/#about' },
+        ': honour the comfort of chai, welcome bold modern flavours, and make every everyday sip worth looking forward to. Ready to step outside your usual order? Browse the ',
+        { type: 'link', text: 'full six-drink collection', to: '/#drinks' },
+        ' and see which glass catches your eye first.',
+      ],
+    },
+  ],
+};

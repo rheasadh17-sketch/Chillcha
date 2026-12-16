@@ -1,18 +1,20 @@
 import { AtSign, Instagram, Mail, Youtube } from 'lucide-react';
+import { AppLink } from '../lib/router';
 import { BrandMark } from './BrandMark';
 
 const FOOTER_LINKS_PRIMARY = [
-  { label: 'Home', href: '#home' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Explore Drinks', href: '#drinks' },
-  { label: 'Vibe Quiz', href: '#quiz' },
+  { label: 'Home', to: '/' },
+  { label: 'About Us', to: '/#about' },
+  { label: 'Explore Drinks', to: '/#drinks' },
+  { label: 'Vibe Quiz', to: '/#quiz' },
+  { label: 'Blog', to: '/blog' },
 ] as const;
 
 const FOOTER_LINKS_SECONDARY = [
-  { label: 'The Experience', href: '#experience' },
-  { label: 'Why CHILLCHA', href: '#why' },
-  { label: 'Chill Club', href: '#community' },
-  { label: 'Contact Us', href: '#contact' },
+  { label: 'The Experience', to: '/#experience' },
+  { label: 'Why CHILLCHA', to: '/#why' },
+  { label: 'Chill Club', to: '/#community' },
+  { label: 'Contact Us', to: '/#contact' },
 ] as const;
 
 export function Footer() {
@@ -22,9 +24,9 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-12 lg:gap-10">
           {/* Brand column */}
           <div className="md:col-span-5">
-            <a href="#home" aria-label="Back to CHILLCHA home" className="inline-block">
+            <AppLink to="/" aria-label="Back to CHILLCHA home" className="inline-block">
               <BrandMark inverted />
-            </a>
+            </AppLink>
             <p className="mt-4 font-display text-lg font-semibold tracking-wide text-peach">
               Sip. Chill. Repeat.
             </p>
@@ -40,13 +42,13 @@ export function Footer() {
               <h3 className="text-sm font-semibold tracking-wide text-cream">Explore</h3>
               <ul className="mt-4 space-y-2.5 text-sm tracking-[0.01em] text-cream/75">
                 {FOOTER_LINKS_PRIMARY.map((link) => (
-                  <li key={link.href}>
-                    <a
-                      href={link.href}
+                  <li key={link.to}>
+                    <AppLink
+                      to={link.to}
                       className="inline-block py-0.5 transition-colors duration-150 hover:text-peach"
                     >
                       {link.label}
-                    </a>
+                    </AppLink>
                   </li>
                 ))}
               </ul>
@@ -56,13 +58,13 @@ export function Footer() {
               <h3 className="text-sm font-semibold tracking-wide text-cream">Brand</h3>
               <ul className="mt-4 space-y-2.5 text-sm tracking-[0.01em] text-cream/75">
                 {FOOTER_LINKS_SECONDARY.map((link) => (
-                  <li key={link.href}>
-                    <a
-                      href={link.href}
+                  <li key={link.to}>
+                    <AppLink
+                      to={link.to}
                       className="inline-block py-0.5 transition-colors duration-150 hover:text-peach"
                     >
                       {link.label}
-                    </a>
+                    </AppLink>
                   </li>
                 ))}
               </ul>
@@ -76,27 +78,27 @@ export function Footer() {
               @chillchaclub <span aria-hidden="true">·</span> #ChillWithChillcha
             </p>
             <div className="mt-4 flex items-center gap-2.5">
-              <a
-                href="#community"
+              <AppLink
+                to="/#community"
                 aria-label="CHILLCHA on Instagram"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream/20 text-cream transition-colors duration-150 hover:border-peach hover:bg-peach hover:text-charcoal"
               >
                 <Instagram className="h-4 w-4" />
-              </a>
-              <a
-                href="#community"
+              </AppLink>
+              <AppLink
+                to="/#community"
                 aria-label="CHILLCHA on Threads"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream/20 text-cream transition-colors duration-150 hover:border-berry hover:bg-berry hover:text-charcoal"
               >
                 <AtSign className="h-4 w-4" />
-              </a>
-              <a
-                href="#community"
+              </AppLink>
+              <AppLink
+                to="/#community"
                 aria-label="CHILLCHA on YouTube"
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream/20 text-cream transition-colors duration-150 hover:border-matcha hover:bg-matcha hover:text-charcoal"
               >
                 <Youtube className="h-4 w-4" />
-              </a>
+              </AppLink>
               <a
                 href="mailto:hello@chillcha-example.com"
                 aria-label="Email CHILLCHA"
