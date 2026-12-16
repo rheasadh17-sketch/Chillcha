@@ -1,11 +1,16 @@
 import { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { ArrowLeft, Check, Copy } from 'lucide-react';
+import { AppLink } from '../lib/router';
 import { Reveal } from './Reveal';
 
 const CONTACT_EMAIL = 'hello@chillcha-example.com';
 const INSTAGRAM_HANDLE = '@chillchaclub';
 
-export function ContactSection() {
+interface ContactSectionProps {
+  asPage?: boolean;
+}
+
+export function ContactSection({ asPage = false }: ContactSectionProps) {
   const [copiedField, setCopiedField] = useState<'email' | 'instagram' | null>(null);
 
   const handleCopy = async (value: string, field: 'email' | 'instagram') => {
@@ -19,8 +24,21 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="bg-cream py-20 sm:py-24 lg:py-28">
+    <section
+      id="contact"
+      className={asPage ? 'bg-cream pb-20 pt-8 sm:pb-24 sm:pt-12 lg:pb-28 lg:pt-14' : 'bg-cream py-20 sm:py-24 lg:py-28'}
+    >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        {asPage && (
+          <AppLink
+            to="/"
+            className="mb-8 inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-tea whitespace-nowrap transition-colors duration-150 hover:text-tea-dark"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back to Home
+          </AppLink>
+        )}
+
         <Reveal>
           <div className="rounded-[2.25rem] bg-peach p-7 text-charcoal sm:p-11 lg:p-14">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
@@ -28,12 +46,19 @@ export function ContactSection() {
               <div className="flex flex-col justify-between lg:col-span-5">
                 <div>
                   <p className="text-sm font-semibold text-charcoal/80">Contact Us</p>
-                  <h2 className="mt-3 text-[clamp(2rem,3.3vw,2.85rem)] font-bold leading-[1.06] tracking-tight text-charcoal text-balance">
-                    LET&apos;S TALK CHAI &amp; GOOD IDEAS.
-                  </h2>
+                  {asPage ? (
+                    <h1 className="mt-3 text-[clamp(2rem,3.4vw,2.9rem)] font-bold leading-[1.06] tracking-tight text-charcoal text-balance">
+                      CONNECT FOR REFRESHING BEVERAGES IN INDIA.
+                    </h1>
+                  ) : (
+                    <h2 className="mt-3 text-[clamp(2rem,3.3vw,2.85rem)] font-bold leading-[1.06] tracking-tight text-charcoal text-balance">
+                      LET&apos;S TALK CHAI &amp; GOOD IDEAS.
+                    </h2>
+                  )}
                   <p className="mt-4 max-w-md text-sm leading-[1.7] text-charcoal/85 sm:text-[0.95rem]">
                     Planning a college fest, creative collaboration, café pop-up concept, or simply
-                    want to say hello? Drop us a note anytime using the contact details here.
+                    want to chat about flavoured iced tea and summer coolers? Drop CHILLCHA a note
+                    anytime using the contact details here.
                   </p>
                 </div>
 
@@ -77,12 +102,12 @@ export function ContactSection() {
                 <div className="flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     <p className="text-xs font-semibold text-charcoal/75">Instagram</p>
-                    <a
-                      href="#community"
+                    <AppLink
+                      to="/#community"
                       className="mt-1 inline-block font-display text-xl font-bold tracking-tight text-charcoal underline-offset-4 hover:underline sm:text-2xl"
                     >
                       {INSTAGRAM_HANDLE}
-                    </a>
+                    </AppLink>
                     <p className="mt-0.5 text-xs text-charcoal/80">
                       instagram.com/chillchaclub (placeholder)
                     </p>

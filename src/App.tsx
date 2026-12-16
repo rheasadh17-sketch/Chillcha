@@ -4,11 +4,13 @@
  */
 
 import { useMemo, useState } from 'react';
+import { AboutPage } from './components/AboutPage';
 import { AboutSection } from './components/AboutSection';
 import { BlogArticlePage } from './components/BlogArticlePage';
 import { BlogIndexPage } from './components/BlogIndexPage';
 import { BlogSection } from './components/BlogSection';
 import { CommunitySection } from './components/CommunitySection';
+import { ContactPage } from './components/ContactPage';
 import { ContactSection } from './components/ContactSection';
 import { DrinkDetailDrawer } from './components/DrinkDetailDrawer';
 import { DrinksSection } from './components/DrinksSection';
@@ -29,18 +31,25 @@ function HomePage({ onSelectDrink }: { onSelectDrink: (id: DrinkId) => void }) {
       '@type': 'WebSite',
       name: 'CHILLCHA',
       description:
-        'CHILLCHA — Sip. Chill. Repeat. A colourful contemporary tea and refreshing beverage brand blending traditional chai culture with modern iced tea experiences.',
+        'Discover CHILLCHA — flavoured iced tea in India, iced chai blends, and refreshing beverages crafted for modern hangouts.',
       url: window.location.origin,
     }),
     []
   );
 
   usePageSeo({
-    title: 'CHILLCHA — Sip. Chill. Repeat.',
+    title: 'CHILLCHA — Flavoured Iced Tea India & Iced Chai Blends',
     description:
-      'From classic chai moods to refreshing iced tea moments, discover six signature drinks, take the flavour quiz, and explore The Chill Journal on CHILLCHA.',
+      'Discover CHILLCHA — flavoured iced tea in India, iced chai blends, and refreshing beverages. Explore six summer coolers, take the vibe quiz, and sip.',
     path: '/',
     type: 'website',
+    keywords: [
+      'flavoured iced tea India',
+      'iced chai India',
+      'refreshing beverages India',
+      'summer coolers India',
+      'CHILLCHA',
+    ],
     jsonLd,
   });
 
@@ -67,15 +76,24 @@ function AppShell() {
     ? DRINKS.find((drink) => drink.id === selectedDrinkId) ?? null
     : null;
 
-  const isBlogIndex = pathname === '/blog';
-  let blogSlug: string | null = null;
-  if (pathname.startsWith('/blog/')) {
+  let pageContent;
+  if (pathname === '/about') {
+    pageContent = <AboutPage />;
+  } else if (pathname === '/contact') {
+    pageContent = <ContactPage />;
+  } else if (pathname === '/blog') {
+    pageContent = <BlogIndexPage />;
+  } else if (pathname.startsWith('/blog/')) {
     const rawSlug = pathname.slice(6);
+    let blogSlug = rawSlug;
     try {
       blogSlug = decodeURIComponent(rawSlug);
     } catch {
       blogSlug = rawSlug;
     }
+    pageContent = <BlogArticlePage key={blogSlug} slug={blogSlug} onSelectDrink={setSelectedDrinkId} />;
+  } else {
+    pageContent = <HomePage onSelectDrink={setSelectedDrinkId} />;
   }
 
   return (
@@ -89,15 +107,7 @@ function AppShell() {
 
       <Navbar />
 
-      <main id="main-content">
-        {isBlogIndex ? (
-          <BlogIndexPage />
-        ) : blogSlug ? (
-          <BlogArticlePage key={blogSlug} slug={blogSlug} onSelectDrink={setSelectedDrinkId} />
-        ) : (
-          <HomePage onSelectDrink={setSelectedDrinkId} />
-        )}
-      </main>
+      <main id="main-content">{pageContent}</main>
 
       <Footer />
 

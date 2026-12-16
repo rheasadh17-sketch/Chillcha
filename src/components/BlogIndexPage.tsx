@@ -39,18 +39,18 @@ export function BlogIndexPage() {
   );
 
   usePageSeo({
-    title: 'The Chill Journal — Tea & Drink Stories | CHILLCHA',
+    title: 'CHILLCHA Blog — Summer Coolers India & Beverage Guides',
     description:
-      'Read long-form CHILLCHA stories on refreshing beverages, Gen Z drink trends, summer hydration tips, and India’s changing chai culture.',
+      'Explore CHILLCHA stories on summer coolers in India, Gen Z beverage trends, flavoured iced tea, and India’s evolving chai culture.',
     path: '/blog',
     image: BLOG_POSTS[0].coverImage,
     type: 'website',
     keywords: [
+      'summer coolers India',
       'CHILLCHA blog',
-      'beverage trends',
-      'summer drinks guide',
+      'Gen Z beverage trends India',
+      'refreshing summer drinks India',
       'Indian chai culture',
-      'iced tea articles',
     ],
     jsonLd,
   });
@@ -76,13 +76,13 @@ export function BlogIndexPage() {
 
         <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-sm font-semibold text-tea">CHILLCHA Blog</p>
-            <h1 className="mt-2.5 text-[clamp(2.4rem,4.4vw,3.9rem)] font-bold leading-[1.04] tracking-tight text-charcoal text-balance">
-              THE CHILL JOURNAL.
+            <p className="text-sm font-semibold text-tea">The Chill Journal</p>
+            <h1 className="mt-2.5 text-[clamp(2.25rem,4.1vw,3.55rem)] font-bold leading-[1.05] tracking-tight text-charcoal text-balance">
+              SUMMER COOLERS &amp; TEA STORIES IN INDIA.
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-charcoal-soft">
-              Thoughtful reads on the beverage industry, refreshing summer drinks, youth lifestyle,
-              and how classic chai culture meets modern iced tea.
+              Thoughtful CHILLCHA guides on summer coolers in India, Gen Z beverage trends,
+              refreshing summer drinks, and how traditional chai culture meets modern iced tea.
             </p>
           </div>
 

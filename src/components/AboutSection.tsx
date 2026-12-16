@@ -1,4 +1,6 @@
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { MEDIA } from '../data/chillchaData';
+import { AppLink } from '../lib/router';
 import { ResilientImage } from './ResilientImage';
 import { Reveal } from './Reveal';
 
@@ -6,7 +8,7 @@ const PILLARS = [
   {
     index: '01.',
     title: 'Our Mission',
-    body: 'Bring colour, creativity, and genuine refreshment to everyday routines by uniting the timeless warmth of chai with lively, modern iced teas.',
+    body: 'Bring colour, creativity, and genuine refreshment to everyday routines by uniting the timeless warmth of chai with lively iced chai and modern iced teas.',
   },
   {
     index: '02.',
@@ -21,10 +23,27 @@ const PILLARS = [
   },
 ] as const;
 
-export function AboutSection() {
+interface AboutSectionProps {
+  asPage?: boolean;
+}
+
+export function AboutSection({ asPage = false }: AboutSectionProps) {
   return (
-    <section id="about" className="bg-cream py-20 sm:py-24 lg:py-28">
+    <section
+      id="about"
+      className={asPage ? 'bg-cream pb-20 pt-8 sm:pb-24 sm:pt-12 lg:pb-28 lg:pt-14' : 'bg-cream py-20 sm:py-24 lg:py-28'}
+    >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        {asPage && (
+          <AppLink
+            to="/"
+            className="mb-8 inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-tea whitespace-nowrap transition-colors duration-150 hover:text-tea-dark"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Back to Home
+          </AppLink>
+        )}
+
         <Reveal>
           <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-14">
             {/* Left: Authentic lifestyle café photograph */}
@@ -33,6 +52,7 @@ export function AboutSection() {
                 <ResilientImage
                   src={MEDIA.cafeFriends}
                   alt="Three cheerful young friends laughing and clinking chilled glasses of iced chai, peach iced tea, and berry iced tea at a sunlit modern café table"
+                  loading={asPage ? 'eager' : 'lazy'}
                   fallbackLabel="Friends at the Café"
                   className="h-full w-full object-cover object-center"
                 />
@@ -46,20 +66,27 @@ export function AboutSection() {
             <div className="flex flex-col justify-center lg:col-span-6">
               <p className="text-sm font-semibold text-tea">About CHILLCHA</p>
 
-              <h2 className="mt-3 max-w-lg text-[clamp(2rem,3.4vw,3rem)] font-bold leading-[1.08] tracking-tight text-charcoal text-balance">
-                NOT JUST CHAI. IT&apos;S A WHOLE VIBE.
-              </h2>
+              {asPage ? (
+                <h1 className="mt-3 max-w-xl text-[clamp(2.2rem,3.9vw,3.45rem)] font-bold leading-[1.06] tracking-tight text-charcoal text-balance">
+                  NOT JUST CHAI — ICED CHAI IN INDIA, REIMAGINED.
+                </h1>
+              ) : (
+                <h2 className="mt-3 max-w-lg text-[clamp(2rem,3.4vw,3rem)] font-bold leading-[1.08] tracking-tight text-charcoal text-balance">
+                  NOT JUST CHAI. IT&apos;S A WHOLE VIBE.
+                </h2>
+              )}
 
               <div className="mt-6 space-y-4 max-w-[60ch] text-[0.975rem] leading-[1.7] text-charcoal-soft">
                 <p>
-                  For generations, chai has been more than what&apos;s inside the cup—it&apos;s
-                  the pause between lectures, the excuse to gather with friends, and the rhythm of
-                  everyday life.
+                  For generations, Indian chai culture has been more than what&apos;s inside the
+                  cup—it&apos;s the pause between lectures, the excuse to gather with friends, and
+                  the rhythm of everyday life.
                 </p>
                 <p>
                   CHILLCHA celebrates that enduring love for chai and reimagines it for how young
-                  people sip today. We bring together comforting spiced milk tea traditions and
-                  bright, fruit-forward iced tea coolers in one bold, colourful collection.
+                  people sip today. We bring together comforting iced chai in India and bright,
+                  fruit-forward flavoured iced teas in one bold, colourful collection of refreshing
+                  beverages.
                 </p>
                 <p>
                   Whether you reach for slow-brewed cardamom chai over ice or a crisp splash of
@@ -67,6 +94,34 @@ export function AboutSection() {
                   moment you actually look forward to.
                 </p>
               </div>
+
+              {asPage ? (
+                <div className="mt-8 flex flex-wrap items-center gap-3.5">
+                  <AppLink
+                    to="/#drinks"
+                    className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-tea px-6 py-3 text-sm font-semibold text-cream whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-tea-dark"
+                  >
+                    Explore Our Drinks
+                    <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+                  </AppLink>
+                  <AppLink
+                    to="/blog"
+                    className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-charcoal/25 px-6 py-3 text-sm font-semibold text-charcoal whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-charcoal/5"
+                  >
+                    Read The Chill Journal
+                  </AppLink>
+                </div>
+              ) : (
+                <div className="mt-6">
+                  <AppLink
+                    to="/about"
+                    className="group inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-tea whitespace-nowrap transition-colors duration-150 hover:text-tea-dark"
+                  >
+                    Read our full story
+                    <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+                  </AppLink>
+                </div>
+              )}
             </div>
           </div>
 

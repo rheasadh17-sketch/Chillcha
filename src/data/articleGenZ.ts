@@ -3,12 +3,12 @@ import { BLOG_MEDIA, type BlogPost } from './blogTypes';
 
 export const ARTICLE_GEN_Z: BlogPost = {
   slug: 'rise-of-refreshing-beverages-gen-z',
-  title: 'The Rise of Refreshing Beverages: Why Gen Z Loves Experimenting with New Drinks',
-  seoTitle: 'Why Gen Z Loves Refreshing Drinks | CHILLCHA Blog',
+  title: 'Gen Z Beverage Trends in India: Why Young Drinkers Love New Drinks',
+  seoTitle: 'Gen Z Beverage Trends India: New Drinks | CHILLCHA Blog',
   metaDescription:
-    'Discover why Gen Z is reshaping the beverage industry with flavoured iced teas, iced milk chai, bold aesthetics, and mood-based drink choices.',
+    'Explore Gen Z beverage trends in India—from trending iced tea flavours and iced milk chai to why young drinkers love experimenting with new drinks.',
   excerpt:
-    'From colourful iced teas to spiced milk chillers, discover why younger drinkers are skipping predictable sodas in favour of expressive, flavour-first sips.',
+    'The rise of refreshing beverages: discover why younger drinkers in India are skipping predictable sodas for trending iced tea flavours and spiced milk chillers.',
   category: 'Youth Culture',
   publishedDate: 'December 15, 2026',
   publishedIso: '2026-12-15',
@@ -24,14 +24,14 @@ export const ARTICLE_GEN_Z: BlogPost = {
   buttonClass: 'bg-berry text-charcoal hover:bg-berry-deep',
   featuredDrinkIds: ['berry-blast', 'peach-please'],
   keywords: [
-    'refreshing beverages',
-    'Gen Z drink trends',
-    'flavoured iced tea',
+    'Gen Z beverage trends India',
+    'trending iced tea flavours India',
+    'refreshing beverages India',
+    'flavoured iced tea India',
     'modern beverage industry',
     'youth lifestyle',
-    'iced milk tea',
+    'iced chai India',
     'café culture',
-    'cold drinks for young adults',
   ],
   blocks: [
     {
@@ -108,8 +108,10 @@ export const ARTICLE_GEN_Z: BlogPost = {
       type: 'paragraph',
       runs: [
         'Notice how often group chats joke about a friend being "an iced peach tea person" or "strictly a masala chai loyalist." Those lighthearted labels show that ',
-        { type: 'strong', text: 'Gen Z drink trends' },
-        ' are deeply tied to identity and mood matching. That is also why interactive discovery—like our quick ',
+        { type: 'strong', text: 'Gen Z beverage trends in India' },
+        ' are deeply tied to identity and mood matching—driving buzz around ',
+        { type: 'strong', text: 'trending iced tea flavours in India' },
+        ' alongside chilled chai. That is also why interactive discovery—like our quick ',
         { type: 'link', text: 'CHILLCHA Vibe Quiz', to: '/#quiz' },
         '—resonates so strongly: choosing a drink feels more like picking a vibe for the afternoon than ticking an item off a menu.',
       ],
@@ -256,7 +258,7 @@ export const ARTICLE_GEN_Z: BlogPost = {
       type: 'paragraph',
       runs: [
         'At CHILLCHA, that belief sits behind ',
-        { type: 'link', text: 'our entire brand story', to: '/#about' },
+        { type: 'link', text: 'our entire brand story', to: '/about' },
         ': honour the comfort of chai, welcome bold modern flavours, and make every everyday sip worth looking forward to. Ready to step outside your usual order? Browse the ',
         { type: 'link', text: 'full six-drink collection', to: '/#drinks' },
         ' and see which glass catches your eye first.',

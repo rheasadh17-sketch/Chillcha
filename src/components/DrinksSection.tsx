@@ -41,8 +41,9 @@ export function DrinksSection({ onSelectDrink }: DrinksSectionProps) {
                 FIND YOUR PERFECT CHILL.
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-charcoal-soft sm:text-[0.975rem]">
-                Six signature tea creations—each with its own colour, flavour profile, and mood.
-                Select any drink to read its full tasting story.
+                Six signature blends spanning creamy iced chai and bright fruit summer coolers—each
+                with its own colour, flavour profile, and mood. Select any drink for full tasting
+                notes.
               </p>
             </div>
 

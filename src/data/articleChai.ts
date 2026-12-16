@@ -3,12 +3,12 @@ import { BLOG_MEDIA, type BlogPost } from './blogTypes';
 
 export const ARTICLE_CHAI: BlogPost = {
   slug: 'traditional-chai-to-modern-chillers-india',
-  title: "From Traditional Chai to Modern Chillers: How India's Beverage Culture Is Changing",
-  seoTitle: 'Chai to Modern Chillers in India | CHILLCHA Blog',
+  title: 'Indian Chai Culture: From Traditional Chai to Modern Chillers',
+  seoTitle: 'Indian Chai Culture: Traditional to Iced | CHILLCHA Blog',
   metaDescription:
-    "Trace how India's beverage culture evolved from steaming terracotta kulhad masala chai to iced milk chai, fruity iced teas, and chocolate chai chillers.",
+    'Explore Indian chai culture from steaming terracotta kulhad masala chai to iced milk chai in India, fruity iced teas, and chocolate chai chillers.',
   excerpt:
-    'A journey from steaming roadside kulhads to sleek, ice-clinking glasses—exploring how India keeps its deep love for chai alive while embracing modern chillers.',
+    'A journey from steaming roadside kulhads to sleek, ice-clinking glasses—exploring how Indian chai culture embraces iced milk chai and modern chillers.',
   category: 'Chai Heritage',
   publishedDate: 'December 8, 2026',
   publishedIso: '2026-12-08',
@@ -24,15 +24,14 @@ export const ARTICLE_CHAI: BlogPost = {
   buttonClass: 'bg-tea text-cream hover:bg-tea-dark',
   featuredDrinkIds: ['classic-chill', 'choco-chai'],
   keywords: [
-    'Indian beverage culture',
+    'Indian chai culture',
+    'iced milk chai India',
+    'iced chai India',
     'traditional chai',
     'masala chai',
-    'modern iced tea',
-    'iced milk chai',
+    'flavoured iced tea India',
     'Indian café culture',
-    'contemporary tea brands',
     'chocolate chai',
-    'chai culture in India',
   ],
   blocks: [
     {
@@ -87,7 +86,7 @@ export const ARTICLE_CHAI: BlogPost = {
       type: 'paragraph',
       runs: [
         'That gap opened the door wide for ',
-        { type: 'strong', text: 'iced milk chai' },
+        { type: 'strong', text: 'iced milk chai in India' },
         ' and ',
         { type: 'strong', text: 'modern iced tea' },
         '. Suddenly, you did not have to choose between the comforting tea flavours you genuinely loved and the crisp refreshment a warm afternoon demanded. Pouring slow-brewed Assam tea over crystal ice with velvety milk—as we do in ',
@@ -234,7 +233,7 @@ export const ARTICLE_CHAI: BlogPost = {
       heading: 'Where classic chai comfort meets playful iced refreshment',
       runs: [
         'Read more about the vision behind ',
-        { type: 'link', text: 'CHILLCHA', to: '/#about' },
+        { type: 'link', text: 'CHILLCHA', to: '/about' },
         ', explore all six signature blends, or take our quick ',
         { type: 'link', text: 'Vibe Quiz', to: '/#quiz' },
         ' to see whether you lean toward cosy chai or crisp fruity iced tea.',

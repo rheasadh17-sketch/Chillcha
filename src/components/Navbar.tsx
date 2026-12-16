@@ -83,7 +83,13 @@ export function Navbar() {
         <nav aria-label="Primary navigation" className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => {
             const isActive =
-              link.id === 'blog' ? isBlogRoute || activeId === 'blog' : activeId === link.id;
+              link.id === 'blog'
+                ? isBlogRoute || activeId === 'blog'
+                : link.id === 'about'
+                  ? pathname === '/about' || activeId === 'about'
+                  : link.id === 'contact'
+                    ? pathname === '/contact' || activeId === 'contact'
+                    : activeId === link.id;
             return (
               <AppLink
                 key={link.id}

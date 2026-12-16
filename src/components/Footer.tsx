@@ -4,7 +4,7 @@ import { BrandMark } from './BrandMark';
 
 const FOOTER_LINKS_PRIMARY = [
   { label: 'Home', to: '/' },
-  { label: 'About Us', to: '/#about' },
+  { label: 'About Us', to: '/about' },
   { label: 'Explore Drinks', to: '/#drinks' },
   { label: 'Vibe Quiz', to: '/#quiz' },
   { label: 'Blog', to: '/blog' },
@@ -14,7 +14,7 @@ const FOOTER_LINKS_SECONDARY = [
   { label: 'The Experience', to: '/#experience' },
   { label: 'Why CHILLCHA', to: '/#why' },
   { label: 'Chill Club', to: '/#community' },
-  { label: 'Contact Us', to: '/#contact' },
+  { label: 'Contact Us', to: '/contact' },
 ] as const;
 
 export function Footer() {

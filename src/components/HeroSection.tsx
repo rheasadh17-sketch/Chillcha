@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { DRINKS, MEDIA, type DrinkId } from '../data/chillchaData';
+import { AppLink } from '../lib/router';
 import { IceCubeAccent, MintSprigAccent, PeachWedgeAccent } from './BotanicalAccents';
 import { ResilientImage } from './ResilientImage';
 
@@ -15,16 +16,16 @@ export function HeroSection({ onSelectDrink }: HeroSectionProps) {
           {/* Left column: Headline & Actions */}
           <div className="animate-fade-up flex flex-col justify-center lg:col-span-6 lg:pr-4">
             <p className="text-sm font-semibold tracking-wide text-tea">
-              Sip. Chill. Repeat.
+              Sip. Chill. Repeat. <span aria-hidden="true">·</span> Your chai, your vibe
             </p>
 
-            <h1 className="mt-4 max-w-[14ch] text-[clamp(2.65rem,4.7vw,4.35rem)] font-bold leading-[1.02] tracking-tight text-charcoal text-balance">
-              YOUR CHAI. YOUR VIBE. YOUR CHILL.
+            <h1 className="mt-4 max-w-[15ch] text-[clamp(2.45rem,4.35vw,3.95rem)] font-bold leading-[1.03] tracking-tight text-charcoal text-balance">
+              YOUR VIBE. FLAVOURED ICED TEA IN INDIA.
             </h1>
 
             <p className="mt-6 max-w-lg text-base leading-relaxed text-charcoal-soft sm:text-[1.0625rem]">
-              From classic chai moods to refreshing iced tea moments, discover your perfect sip with
-              CHILLCHA.
+              From classic iced chai moods to crisp fruit-forward summer coolers, discover
+              refreshing beverages across India crafted for every hangout with CHILLCHA.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5 sm:gap-4">
@@ -36,12 +37,12 @@ export function HeroSection({ onSelectDrink }: HeroSectionProps) {
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </a>
 
-              <a
-                href="#about"
+              <AppLink
+                to="/about"
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-charcoal/25 px-7 py-3 text-sm font-semibold text-charcoal whitespace-nowrap shrink-0 transition-colors duration-200 hover:border-charcoal/50 hover:bg-charcoal/5 active:scale-[0.98]"
               >
                 About Us
-              </a>
+              </AppLink>
             </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-charcoal/10 pt-6 text-[0.8125rem] font-medium text-charcoal-soft">

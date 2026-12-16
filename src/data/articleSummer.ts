@@ -3,12 +3,12 @@ import { BLOG_MEDIA, type BlogPost } from './blogTypes';
 
 export const ARTICLE_SUMMER: BlogPost = {
   slug: 'summer-drinks-guide-stay-refreshed-hydrated',
-  title: 'Summer Drinks Guide: How to Stay Refreshed and Hydrated',
-  seoTitle: 'Summer Drinks Guide: Stay Refreshed | CHILLCHA Blog',
+  title: 'Refreshing Summer Drinks in India: A Guide to Staying Hydrated',
+  seoTitle: 'Refreshing Summer Drinks India Guide | CHILLCHA Blog',
   metaDescription:
-    'Your practical summer drinks guide to staying refreshed and hydrated with water habits, lemon-mint iced tea, mango tea coolers, and chilled peach pours.',
+    'Your guide to refreshing summer drinks in India—stay hydrated with simple water habits, lemon-mint iced tea, and fruity summer cooler drinks.',
   excerpt:
-    'Simple warm-weather hydration habits paired with crisp lemon-mint, juicy peach, and golden mango tea coolers to help you breeze through sunny days.',
+    'A practical summer drinks guide pairing simple warm-weather hydration habits with crisp lemon-mint, peach, and mango summer cooler drinks.',
   category: 'Seasonal Guides',
   publishedDate: 'December 12, 2026',
   publishedIso: '2026-12-12',
@@ -24,15 +24,14 @@ export const ARTICLE_SUMMER: BlogPost = {
   buttonClass: 'bg-matcha text-charcoal hover:bg-matcha-deep',
   featuredDrinkIds: ['lemon-zing', 'mango-masti'],
   keywords: [
+    'refreshing summer drinks India',
+    'summer cooler drinks India',
     'summer drinks guide',
+    'summer coolers India',
     'stay refreshed and hydrated',
-    'refreshing summer drinks',
-    'iced tea for summer',
-    'hydration tips',
     'lemon and mint iced tea',
     'mango tea cooler',
     'peach iced tea',
-    'beat the summer heat',
   ],
   blocks: [
     {
@@ -80,8 +79,10 @@ export const ARTICLE_SUMMER: BlogPost = {
       type: 'paragraph',
       runs: [
         'Plenty of people genuinely mean to drink more fluids during hot months, only to lose enthusiasm for plain water by mid-afternoon. Adding a few ',
-        { type: 'strong', text: 'refreshing summer drinks' },
-        ' alongside your regular water gives your palate bright citrus, cool mint, or ripe fruit notes to look forward to—making it much easier to keep pausing for a cool drink break during busy days.',
+        { type: 'strong', text: 'refreshing summer drinks in India' },
+        '—especially crisp, tea-based ',
+        { type: 'strong', text: 'summer cooler drinks' },
+        '—alongside your regular water gives your palate bright citrus, cool mint, or ripe fruit notes to look forward to, making it much easier to keep pausing for a cool break during busy days.',
       ],
     },
     {
